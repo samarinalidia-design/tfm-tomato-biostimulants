@@ -14,6 +14,8 @@ and `08_chlorophyll_target` remain the main analysis; nothing in those folders w
 | `scripts/r07`, `r08` | List of included studies (Annex F; bibliographic data from Crossref) |
 | `scripts/r09` | Frozen versus corrected tables (Table 18) |
 | `scripts/r11`, `r12` | Record-level reconstruction of search and selection; pooled effects by route of discovery |
+| `scripts/r13`–`r16` | Training weights, error decomposition, availability of descriptors, predicted stress damage (protocol written before the runs: `results/r13/PROTOCOL_r13_r16.md`, SHA-256 in `PROTOCOL_sha256.txt`) |
+| `scripts/r17` | Stressed chlorophyll contrasts by class and Table D1 from the main model |
 | `scripts/figs_*.py`, `fstyle.py` | All figures of the thesis (panel order: fruit yield, dry biomass, leaf chlorophyll) |
 | `results/`, `figures/` | Outputs (PNG 300 dpi and PDF) |
 

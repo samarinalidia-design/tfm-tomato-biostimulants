@@ -27,7 +27,7 @@ def flow():
         hl = y in (30, 20); box(a, 0.2, y, 33.6, 6.6, t, fc='#eef3f8' if hl else '#f4f4f4', ec=EC['yield'] if hl else '#888', fs=5.7)
     for y in Y[:-1]:
         arr(a, 17, y, 17, y - 3.4)
-    for y, t in zip((88.3, 78.3, 68.3, 58.3, 48.3, 38.3, 28.3), ('30,836 duplicates removed', '4,801 records ≥ 2024 and 9 without year,\noutside the development window', '5,599 excluded: stress 2,365; crop 1,762;\nnot primary 837; biostimulant 635', '540 not retained: crop 301; stress 122;\nbiostimulant 85; not primary 4;\nduplicates 22; first published ≥ 2024 6', '554 full texts not obtained: no open route 402;\nroute not usable 152', '367: other classes (B 142, C 32, D 54,\nE 44, X 92); 3 duplicate versions', '104 without eligible target value;\n17 out of scope on full reading')):
+    for y, t in zip((88.3, 78.3, 68.3, 58.3, 48.3, 38.3, 28.3), ('30,836 duplicates removed', '4,801 records ≥ 2024 and 9 without year,\noutside the development window', '5,599 excluded: no drought, salinity or\nheat term 2,365; no tomato 1,762;\nno biostimulant 635; not primary 837', '540 not retained: no term for tomato 301,\nstress 122 or biostimulant 85; not primary 4;\nduplicates 22; first published ≥ 2024 6', '554 full texts not obtained: no open route 402;\nroute not usable 152', '367: other classes (B 142, C 32, D 54,\nE 44, X 92); 3 duplicate versions', '104 without eligible target value;\n17 out of scope on full reading')):
         a.plot([17, 35], [y, y], color='#aaa', lw=0.6); a.text(35.6, y, t, fontsize=5.0, va='center', color=MUTED, linespacing=1.2)
     R_ = {90: 'Records in the separate registry: 108', 70: 'Full texts obtained and screened: 80', 40: 'Studies processed: 58', 20: '57 studies with computable contrasts\n2,001 candidate contrasts'}
     for y, t in R_.items():
@@ -215,7 +215,7 @@ def pooled():
             clip_arrow(a, pct(r.pi_lo), pct(r.pi_hi), y, -60, 260, c, 0.7); clip_arrow(a, pct(r.ci_lo), pct(r.ci_hi), y, -60, 260, c, 2.4); a.plot(pct(r.mu), y, 'D' if k == 'TRAIN_primary' else 'o', color=c, ms=4.2, mfc='white' if k.startswith('TEST') else c, zorder=4)
             a.text(1.04, y, f'{pct(r.mu):+.0f} [{pct(r.ci_lo):+.0f}, {pct(r.ci_hi):+.0f}]', transform=a.get_yaxis_transform(), fontsize=5.4, va='center')
         a.set_yticks([-i for i in range(len(rows))]); a.set_yticklabels([f'{l} ({int(P.loc[k, "studies"])})' for k, l in rows], fontsize=5.6); a.axvline(0, color=RED, lw=0.6); a.set_xlim(-60, 260); a.set_xlabel('Effect, %'); panel(a, 'abcd'[q], EL[e], x=-0.35)
-    fig.text(0.5, 0.03, 'Thick line: 95% CI of the mean (CR2); thin line: 95% prediction interval for a new study (arrowhead: continues beyond the axis); open symbol: TEST.', ha='center', fontsize=5.2, color=MUTED)
+    fig.text(0.5, 0.03, 'Thick line: 95% CI of the mean (CR2); thin line: 95% prediction interval for a new contrast in a new study (arrowhead: continues beyond the axis); open symbol: TEST.', ha='center', fontsize=5.2, color=MUTED)
     save(fig, 'F12_pooled')
 
 
@@ -238,7 +238,7 @@ def heterogeneity():
     a = ax[2]; gains = [0, 10, 25, 50]; mk = dict(zip(EPS, 'osD^'))
     for e in EPS:
         r = prim[e]; sd = np.sqrt(r.tau2_study + r.tau2_within + r.se_CR2 ** 2); pr = [100 * (1 - stats.norm.cdf((np.log(1 + x / 100) - r.mu) / sd)) for x in gains]; a.plot(gains, pr, marker=mk[e], color=EC[e], ms=3.8, lw=1.3, label=ES[e]); out.append((e, 'P', *np.round(pr, 1)))
-    a.set_ylim(0, 100); a.set_xlabel('Gain threshold, %'); a.set_ylabel('P(new study exceeds), %'); a.legend(loc='upper center', bbox_to_anchor=(0.4, -0.22), ncol=2, columnspacing=0.8, handlelength=1.4, fontsize=5.4); panel(a, 'c', 'Chance of a gain', x=-0.15)
+    a.set_ylim(0, 100); a.set_xlabel('Gain threshold, %'); a.set_ylabel('P(new contrast exceeds), %'); a.legend(loc='upper center', bbox_to_anchor=(0.4, -0.22), ncol=2, columnspacing=0.8, handlelength=1.4, fontsize=5.4); panel(a, 'c', 'Chance of a gain', x=-0.15)
     save(fig, 'F13_heterogeneity')
     for o in out:
         print(o)

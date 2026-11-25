@@ -1,0 +1,20 @@
+block,descriptor,applicable,reported,share,contrasts,in_design_set
+Timing of stress,"Onset stage, coded phase",70,44,62.857142857142854,339,free text in design set
+Timing of stress,"Duration in days, number",70,9,12.857142857142858,64,"yes, sparse"
+Physical stress,Salinity: NaCl concentration (mM),28,24,85.71428571428571,136,yes
+Physical stress,Salinity: EC of irrigation water,28,9,32.142857142857146,42,"yes, sparse"
+Physical stress,Salinity: kind of measure (NaCl or EC),28,26,92.85714285714286,146,no
+Physical stress,Drought: supply as % FC or % ETc,27,16,59.25925925925926,117,no
+Product application,"Dose, number with unit class",76,38,50.0,360,yes
+Product application,Number of applications,76,49,64.47368421052632,578,partly
+Product application,Phase of application,76,66,86.84210526315789,713,free text in design set
+Product application,Application relative to stress onset (phases),70,39,55.714285714285715,293,no
+Product application,Days between application and stress,70,6,8.571428571428571,25,"yes, sparse"
+Yield definition,Scope (total or marketable),76,51,67.10526315789474,553,yes
+Yield definition,Harvest window,76,46,60.526315789473685,467,yes
+Initial conditions,Soil electrical conductivity,76,20,26.31578947368421,135,"yes, sparse"
+Initial conditions,Soil pH,76,27,35.526315789473685,312,"yes, sparse"
+Initial conditions,Nitrogen supply (kg ha⁻¹),76,7,9.210526315789474,83,no
+Initial conditions,Day temperature,76,8,10.526315789473685,25,"yes, sparse"
+Initial conditions,Relative humidity,76,3,3.9473684210526314,14,"yes, sparse"
+Outcome of the stress,Unstressed control (D = ln(S/C) computable),70,53,75.71428571428571,361,conditional only

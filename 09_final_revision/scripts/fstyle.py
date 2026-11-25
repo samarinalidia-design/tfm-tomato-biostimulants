@@ -75,7 +75,7 @@ def test_pred(ep):
     P = pd.read_csv(C8R / 'c12_test_predictions.csv'); return P[P.endpoint == ('CHL_CONTENT' if ep == 'chlorophyll' else 'CHL_INDEX')]
 
 
-def boot_gain(P, base='BASELINE_mean', weight='contrast', B=2000, seed=1):
+def boot_gain(P, base='BASELINE_mean', weight='contrast', B=4000, seed=7):
     """% change of RMSE vs the mean with study-bootstrap CI for every model of a prediction table"""
     P = P.assign(e2=(P.y - P.pred) ** 2, study_id=P.study_id.astype(str)); rng = np.random.default_rng(seed); out = {}
     T = {m: g.groupby('study_id').e2.agg(['sum', 'size', 'mean']) for m, g in P.groupby('model')}
