@@ -1,0 +1,767 @@
+study_id,class_final,title,publication_year_manifest,publication_year_numeric,dataset_role_manifest,known_post_2023,publication_year_unknown,analysis_eligible
+35,E,Native plant growth promoting rhizobacteria improve the growth of pepper seedlings and modify the phenolic compounds profile,2023,2023.0,TRAIN_DEV,False,False,True
+72,A,,,,TRAIN_DEV,False,True,True
+77,X,Erratum to: Effects of Arbuscular Mycorrhizal Fungi (AMF) and Biochar On the Growth of Pepper (Capsicum annuum L.) Under Salt Stress,2023,2023.0,TRAIN_DEV,False,False,True
+112,A,The effect of Tecamin Brix-V2 in tomato (Solanum lycopersicum L.) fruit under salt stress,2023,2023.0,TRAIN_DEV,False,False,True
+126,A,Determination of the Effects of Combined use of Paenibacillus sp. S1S22 Strain and Ulva lactuca Extract on Seed Germination and Growth of Tomato Plant,2023,2023.0,TRAIN_DEV,False,False,True
+141,A,Effect of foliar application of nano-nutrients solution on growth and biochemical attributes of tomato (Solanum lycopersicum) under drought stress,2023,2023.0,TRAIN_DEV,False,False,True
+150,A,Pengaruh Inokulasi Glomus etunicatum terhadap Biokimia Tanaman Tomat (Solanum lycopersicum L.) yang Ditanam pada Cekaman Garam,2022,2022.0,TRAIN_DEV,False,False,True
+160,X,"Correction to: Direct and Residual Effects of Water Deficit Stress, Different Sources of Silicon and Plant-Growth Promoting Bacteria on Silicon Fractions in the Soil",2022,2022.0,TRAIN_DEV,False,False,True
+166,X,Water and nutrient requirement in soilless cultivation of tomato (Solanum lycopersicum L) under protected conditions in temperate region of India,2022,2022.0,TRAIN_DEV,False,False,True
+180,X,"Correction to: Nano-Silicon Complexes Enhance Growth, Yield, Water Relations and Mineral Composition in Tanacetum parthenium under Water Deficit Stress",2022,2022.0,TRAIN_DEV,False,False,True
+214,X,Retraction Note to: Screening and differential physiological responses of tomato (Solanum lycopersicum L.) to drought stress,2021,2021.0,TRAIN_DEV,False,False,True
+220,A,Arbuscular Mycorrhiza Symbiosis Enhances Water Status and Soil-Plant Hydraulic Conductance Under Drought,2021,2021.0,TRAIN_DEV,False,False,True
+263,X,THE PROSPECT OF APPLICATION BIOSTIMULANTS OF GROWTH TO INCREASE THE STABILITY OF FRUITING OF FRUIT CROPS,2021,2021.0,TRAIN_DEV,False,False,True
+278,A,USE OF PLANT GROWTH PROMOTING RHIZOBACTERIA AGAINST SALT STRESS FOR TOMATO (SOLANUM LYCOPERSICUM L.) SEEDLING GROWTH,2020,2020.0,TRAIN_DEV,False,False,True
+296,A,USE OF SEED+® AND CROP+® BIOESTIMULANTS ON THE QUALITY OF TOMATO FRUITS UNDER WATER STRESS,2020,2020.0,TRAIN_DEV,False,False,True
+301,E,,,,TRAIN_DEV,False,True,True
+326,X,Irrigation management of European greenhouse vegetable crops,2020,2020.0,TRAIN_DEV,False,False,True
+350,X,Impact of climate change on agriculture production and its sustainable solutions,2019,2019.0,TRAIN_DEV,False,False,True
+364,D,Contribution of the arbuscular mycorrhizal symbiosis to the regulation of radial root water transport in maize plants under water deficit,2019,2019.0,TRAIN_DEV,False,False,True
+373,A,Root inoculation with Azotobacter chroococcum 76A enhances tomato plants adaptation to salt stress under low N conditions,2018,2018.0,TRAIN_DEV,False,False,True
+375,X,Agricultural sustainability and food security,2018,2018.0,TRAIN_DEV,False,False,True
+397,A,Root metabolic plasticity underlies functional diversity in mycorrhiza‐enhanced stress tolerance in tomato,2018,2018.0,TRAIN_DEV,False,False,True
+398,A,Inoculation with Septoglomus constrictum improves tolerance to heat shock in tomato plants,2018,2018.0,TRAIN_DEV,False,False,True
+401,X,Enhancing Quality of Fresh Vegetables Through Salinity Eustress and Biofortification Applications Facilitated by Soilless Cultivation,2018,2018.0,TRAIN_DEV,False,False,True
+417,X,,,,TRAIN_DEV,False,True,True
+418,X,"Erratum to: Mitigation of Salt Stress Negative Effects on Sweet Pepper Using Arbuscular Mycorrhizal Fungi (AMF), Bacillus megaterium and Brassinosteroids (BRs)",2017,2017.0,TRAIN_DEV,False,False,True
+426,X,"Commentary to: “Improving the thiobarbituric acid-reactive-substances assay for estimating lipid peroxidation in plant tissues containing anthocyanin and other interfering compounds” by Hodges et al., Planta (1999) 207:604–611",2017,2017.0,TRAIN_DEV,False,False,True
+429,B,Drought stress promotes the colonization success of a herbivorous mite that manipulates plant defenses,2017,2017.0,TRAIN_DEV,False,False,True
+452,B,Drought-Stressed Tomato Plants Trigger Bottom–Up Effects on the Invasive Tetranychus evansi,2016,2016.0,TRAIN_DEV,False,False,True
+458,X,Crop-specific and single-species mycorrhizal inoculation is the best approach to improve crop growth in controlled environments,2016,2016.0,TRAIN_DEV,False,False,True
+466,X,Soil microbial inoculation increases corn yield and insect attack,2015,2015.0,TRAIN_DEV,False,False,True
+482,A,Arbuscular mycorrhizal symbiosis induces strigolactone biosynthesis under drought and improves drought tolerance in lettuce and tomato,2016,2016.0,TRAIN_DEV,False,False,True
+501,B,Tomato ABSCISIC ACID STRESS RIPENING (ASR) Gene Family Revisited,2014,2014.0,TRAIN_DEV,False,False,True
+511,B,Induced resistance in tomato by SAR activators during predisposing salinity stress,2013,2013.0,TRAIN_DEV,False,False,True
+535,C,Trichoderma-Enriched Biofertilizer Enhances Production and Nutritional Quality of Tomato (Lycopersicon esculentum Mill.) and Minimizes NPK Fertilizer Use,2012,2012.0,TRAIN_DEV,False,False,True
+561,X,Deficit irrigation as an on-farm strategy to maximize crop water productivity in dry areas,2009,2009.0,TRAIN_DEV,False,False,True
+565,E,,,,TRAIN_DEV,False,True,True
+632,A,Rhizospheric actinobacteria of Opuntia sp. “prickly pear” with deaminase activity as growth promoting in Solanum lycopersicum L. under salinity stress,2023,2023.0,TRAIN_DEV,False,False,True
+633,X,,,,TRAIN_DEV,False,True,True
+653,A,Roles of Indigenous Arbuscular Mycorrhizal Fungi and Composts in Improving Tomato Tolerance to Water Stress under Controlled Greenhouse Conditions,2023,2023.0,TRAIN_DEV,False,False,True
+662,B,,,,TRAIN_DEV,False,True,True
+682,B,,,,TRAIN_DEV,False,True,True
+697,A,,,,TRAIN_DEV,False,True,True
+699,A,,,,TRAIN_DEV,False,True,True
+705,A,Cardiolipin synthesis in <i>Pseudomonas fluorescens</i> UM270 plays a relevant role in stimulating plant growth under salt stress,2022,2022.0,TRAIN_DEV,False,False,True
+706,A,,,,TRAIN_DEV,False,True,True
+707,D,,,,TRAIN_DEV,False,True,True
+717,A,,,,TRAIN_DEV,False,True,True
+743,E,<i>SmFLS</i> negatively regulates peel coloring of eggplant (<i>Solanum melongena</i>) under high temperature,2021,2021.0,TRAIN_DEV,False,False,True
+745,A,,,,TRAIN_DEV,False,True,True
+776,D,,,,TRAIN_DEV,False,True,True
+809,A,The Effect Of Trichoderma Seed Priming to Drought Resistance in Tomato (Solanum Lycopersicum L.) Plants,2018,2018.0,TRAIN_DEV,False,False,True
+827,A,Molecular Insights into the Involvement of a Never Ripe Receptor in the Interaction Between Two Beneficial Soil Bacteria and Tomato Plants Under Well-Watered and Drought Conditions,2018,2018.0,TRAIN_DEV,False,False,True
+828,A,,,,TRAIN_DEV,False,True,True
+829,A,Root endophytes improve physiological performance and yield in crops under salt stress by up-regulating the foliar sodium concentration,2018,2018.0,TRAIN_DEV,False,False,True
+835,B,Physiological and Molecular Basis of Drought Tolerance Responses in Tomato (Solanum lycopersicum L.) under Carbon Dioxide Enrichment,2018,2018.0,TRAIN_DEV,False,False,True
+838,A,,,,TRAIN_DEV,False,True,True
+839,D,The bile acid deoxycholate elicits defences in Arabidopsis and reduces bacterial infection,2017,2017.0,TRAIN_DEV,False,False,True
+844,B,Drought stress in tomato increases the performance of adapted and non-adapted strains of Tetranychus urticae,2017,2017.0,TRAIN_DEV,False,False,True
+914,A,Exogenous nitric oxide (NO) ameliorates salinity-induced oxidative stress in tomato (Solanum lycopersicum) plants,2014,2014.0,TRAIN_DEV,False,False,True
+915,D,Treating seeds in menadione sodium bisulphite primes salt tolerance in Arabidopsis by inducing an earlier plant adaptation,2015,2015.0,TRAIN_DEV,False,False,True
+933,X,Response of Cherry Tomato (Solanum lycopersicum var. cerasiforme) to Pruning Systems and Irrigation Rates under Greenhouse Conditions,2013,2013.0,TRAIN_DEV,False,False,True
+947,A,"Effect of Plant Growth-promoting Rhizobacteria (PGPRs) on plant growth, yield, and quality of tomato (Lycopersicon esculentum Mill.) under simulated seawater irrigation",2012,2012.0,TRAIN_DEV,False,False,True
+997,B,Salinity Stress Affects Assimilate Metabolism at the Gene-expression Level during Fruit Development and Improves Fruit Quality in Tomato (Solanum lycopersicum L.),2008,2008.0,TRAIN_DEV,False,False,True
+1182,X,,,,TRAIN_DEV,False,True,True
+D_a2a2b10ff06ceac8,X,Biostimulants: The Futuristic Sustainable Approach for Alleviating Crop Productivity and Abiotic Stress Tolerance,2024,2024.0,TRAIN_DEV,True,False,False
+D_a13b9525a43e50b9,D,Mitigating drought stress by plant-derived biostimulant in Arbequina olive (Olea europeae L.) cultivar conducted in super high density,2023,2023.0,TRAIN_DEV,False,False,True
+D_9dd18bdecae0969e,A,Effect of Abscisic acid and Selenium foliar sprays on drought mitigation in tomato (Solanum lycopersicum L.),2022,2022.0,TRAIN_DEV,False,False,True
+D_1442c5712cf93192,D,,,,TRAIN_DEV,False,True,True
+D_7d532bdcb18d7733,A,The Importance of Initial Application of Biochar On Soil Fertility to Improve Growth and Productivity of Tomato Plants (Solanum lycopersicum L.) Under Drought Stress,2023,2023.0,TRAIN_DEV,False,False,True
+D_86b092ac9ca2d729,A,,,,TRAIN_DEV,False,True,True
+D_29af3eaf8f87d4a7,A,Garden-waste-vermicompost leachate alleviates salinity stress in tomato seedlings by mobilizing salt tolerance mechanisms,2013,2013.0,TRAIN_DEV,False,False,True
+D_862452ee5507278d,A,The Effect of Biostimulants on Fruit Quality of Processing Tomato Grown under Deficit Irrigation,2023,2023.0,TRAIN_DEV,False,False,True
+D_7e397ae922e965a5,A,Fungal endophyte Penicillium janthinellum LK5 improves growth of ABA-deficient tomato under salinity,2013,2013.0,TRAIN_DEV,False,False,True
+D_9cb48f9f1f80975a,B,Reduction in Salt Stress Due to the Action of Halophilic Bacteria That Promote Plant Growth in Solanum lycopersicum,2023,2023.0,TRAIN_DEV,False,False,True
+D_c17d28de0eab6942,B,A Global Metabolic Map Defines the Effects of a Si-Based Biostimulant on Tomato Plants under Normal and Saline Conditions,2021,2021.0,TRAIN_DEV,False,False,True
+D_dd8b67a728ad2ef2,D,"Appraisal of emerging crop management opportunities in fruit trees, grapevines and berry crops facilitated by the application of biostimulants",2020,2020.0,TRAIN_DEV,False,False,True
+773,B,"A putative tomato inositol polyphosphate 5-phosphatase, Le5PT1, is involved in plant growth and abiotic stress responses",2020,2020.0,TRAIN_DEV,False,False,True
+D_73523a3ab4366647,E,Physiological and Biochemical Responses of Plantain Trees (Platanus orientalis L.) Derived from Different Ages to Drought Stress and Ascophyllum nodosum L. Extract,2023,2023.0,TRAIN_DEV,False,False,True
+D_6ce1f67c5c0535ae,B,,,,TRAIN_DEV,False,True,True
+D_95e81a0bece5f1e9,A,Exogenous 5-aminolevulinic acid pretreatment ameliorates oxidative stress triggered by low-temperature stress of Solanum lycopersicum,2018,2018.0,TRAIN_DEV,False,False,True
+D_40bdfd62f12bcd64,X,Endophytic bacteria isolated from medicinal plants induce plant growth promotion and southern blight disease suppression in tomato,2022,2022.0,TRAIN_DEV,False,False,True
+D_aa217b372607ec4c,A,The role of endophytic fungi in combating abiotic stress on tomato,2021,2021.0,TRAIN_DEV,False,False,True
+D_919fd0f8e999d650,B,"Using some growth stimuli, a comparative study of salt tolerance in two tomatoes cultivars and a related wild line with special reference to superoxide dismutases and related micronutrients",2021,2021.0,TRAIN_DEV,False,False,True
+D_85d0a944d8cedb22,A,,,,TRAIN_DEV,False,True,True
+D_576596b8af08181b,A,"Microalgae-cyanobacteria–based biostimulant effect on salinity tolerance mechanisms, nutrient uptake, and tomato plant growth under salt stress",2021,2021.0,TRAIN_DEV,False,False,True
+D_c0ad00e0158ba1df,B,"Characteristics of SlCML39, a Tomato Calmodulin-like Gene, and Its Negative Role in High Temperature Tolerance of Arabidopsis thaliana during Germination and Seedling Growth",2021,2021.0,TRAIN_DEV,False,False,True
+D_a8c0428d13e678bc,A,,,,TRAIN_DEV,False,True,True
+D_fb91c1bcd114386d,B,Isolation and Characterization of Lactic Acid Bacteria (Lactobacillus sp) from Tomato (Solanum lycopersicum),2018,2018.0,TRAIN_DEV,False,False,True
+D_2b1befbb95fe3ac1,A,Endophytic bacteria of desert cactus (Euphorbia trigonas Mill) confer drought tolerance and induce growth promotion in tomato (Solanum lycopersicum L.),2019,2019.0,TRAIN_DEV,False,False,True
+D_0b869c2b741eb5a3,A,,,,TRAIN_DEV,False,True,True
+D_e3c8af625245c5a7,A,Desert-adapted fungal endophytes induce salinity and drought stress resistance in model crops,2021,2021.0,TRAIN_DEV,False,False,True
+D_0dea1827dd555ada,B,"Ascophyllum nodosum-based algal extracts act as enhancers of growth, fruit quality, and adaptation to stress in salinized tomato plants",2018,2018.0,TRAIN_DEV,False,False,True
+D_2d98aea217ec9c4f,A,Biofilms Positively Contribute to Bacillus amyloliquefaciens 54-induced Drought Tolerance in Tomato Plants,2019,2019.0,TRAIN_DEV,False,False,True
+D_376add48af42bdb2,B,Differential Drought Stress Tolerance in Five Varieties of Tomato (Solanum lycopersicum L.): An Evaluation of Photosynthesis and Antioxidant System,2023,2023.0,TRAIN_DEV,False,False,True
+D_73ffb9c5e144253d,B,Effects of 28-homobrassinoloid on key physiological attributes of Solanum lycopersicum seedlings under cadmium stress: Photosynthesis and nitrogen metabolism,2017,2017.0,TRAIN_DEV,False,False,True
+D_dec036bff64f4a0e,B,Enhancing tomato plant growth in a saline environment through the eco-friendly synthesis and optimization of nanoparticles derived from halophytic sources,2023,2023.0,TRAIN_DEV,False,False,True
+D_65e27a8f43ec1066,A,Colonization with arbuscular mycorrhizal fungi improves salinity tolerance of tomato (Solanum lycopersicum L.) plants,2010,2010.0,TRAIN_DEV,False,False,True
+D_8c439a188993378f,D,"Benzyl Amino Purine (BAP), Moringa Leaf Extract and Ascorbic Acid Induced Drought Stress Tolerance in Pea (Pisum sativum L.)",2023,2023.0,TRAIN_DEV,False,False,True
+D_3f726a479d430ad8,X,Plant Biostimulant Regulatory Framework: Prospects in Europe and Current Situation at International Level,2019,2019.0,TRAIN_DEV,False,False,True
+D_cd5d5984991c1340,B,Yield response of greenhouse grown tomato to partial root drying and conventional deficit irrigation,2004,2004.0,TRAIN_DEV,False,False,True
+D_adae240114690a4e,A,The cytokinin-producing plant beneficial bacterium Pseudomonas fluorescens G20-18 primes tomato (Solanum lycopersicum) for enhanced drought stress responses,2022,2022.0,TRAIN_DEV,False,False,True
+D_bfe4cf391959fcea,D,Bacterial and plant natriuretic peptides improve plant defence responses against pathogens,2018,2018.0,TRAIN_DEV,False,False,True
+D_6b97f535e4590545,B,,,,TRAIN_DEV,False,True,True
+D_0ec2e524559f127c,D,Arbuscular mycorrhizal fungi protects maize plants from high temperature stress by regulating photosystem II heterogeneity,2020,2020.0,TRAIN_DEV,False,False,True
+D_129a1be4112beb4d,X,,,,TRAIN_DEV,False,True,True
+D_855668deec8aaadf,D,,,,TRAIN_DEV,False,True,True
+D_1fd681df1a9847b8,X,,,,TRAIN_DEV,False,True,True
+D_0e3a68ee4f3a7a3a,A,,,,TRAIN_DEV,False,True,True
+D_43f72c4503a9a23e,B,,,,TRAIN_DEV,False,True,True
+D_f191fa91f2124367,B,,,,TRAIN_DEV,False,True,True
+D_51ac3b1502067075,X,,,,TRAIN_DEV,False,True,True
+D_faa781c8b5684055,A,,,,TRAIN_DEV,False,True,True
+D_232d913afeeb2cf6,B,,,,TRAIN_DEV,False,True,True
+D_a409d3c9dd25454e,E,,,,TRAIN_DEV,False,True,True
+D_ad314f455b29bb86,B,,,,TRAIN_DEV,False,True,True
+D_5c423c61fea7c8f1,A,,,,TRAIN_DEV,False,True,True
+D_93dbae0ddf194a02,B,,,,TRAIN_DEV,False,True,True
+D_b011f02860cd6a91,A,,,,TRAIN_DEV,False,True,True
+D_a7bf59834c6062b4,B,,,,TRAIN_DEV,False,True,True
+D_c056370f4aed557d,A,,,,TRAIN_DEV,False,True,True
+D_cbce69311a9bcc4d,A,,,,TRAIN_DEV,False,True,True
+D_101475d2ee70c3d1,E,,,,TRAIN_DEV,False,True,True
+D_6e67667852ea77ca,B,,,,TRAIN_DEV,False,True,True
+D_ac545fb8d4f75b1b,C,,,,TRAIN_DEV,False,True,True
+D_39c9836cba1eed39,A,,,,TRAIN_DEV,False,True,True
+D_585e152fad56086b,A,,,,TRAIN_DEV,False,True,True
+D_5638238ffec4605e,C,,,,TRAIN_DEV,False,True,True
+D_feb8f2866112351f,B,,,,TRAIN_DEV,False,True,True
+D_41ed38617492af3a,A,,,,TRAIN_DEV,False,True,True
+D_0438a205e4d2deac,A,,,,TRAIN_DEV,False,True,True
+D_652f7673d22562b7,A,,,,TRAIN_DEV,False,True,True
+D_5795fea8b265e73d,A,,,,TRAIN_DEV,False,True,True
+D_c37726165fd4abc5,C,,,,TRAIN_DEV,False,True,True
+D_e9087c3ebb3b2d55,A,,,,TRAIN_DEV,False,True,True
+D_adda3ddd52623208,A,,,,TRAIN_DEV,False,True,True
+D_5e09d40635eb688c,A,,,,TRAIN_DEV,False,True,True
+D_9ade6969f561f9cc,A,,,,TRAIN_DEV,False,True,True
+D_60bd27241729ef9b,A,,,,TRAIN_DEV,False,True,True
+D_d6b6b51d4115d7f8,D,,,,TRAIN_DEV,False,True,True
+D_bf67c135c9ff5c9a,A,,,,TRAIN_DEV,False,True,True
+D_18f5c939cc8dc6c6,C,,,,TRAIN_DEV,False,True,True
+D_8b60b8e2994d658b,X,,,,TRAIN_DEV,False,True,True
+D_a6e22d4faca3efe1,C,,,,TRAIN_DEV,False,True,True
+D_f3a26f42a2d925e3,E,,,,TRAIN_DEV,False,True,True
+D_511f9b7b83d9b907,A,,,,TRAIN_DEV,False,True,True
+D_fc5e4e4fbaa1dd82,A,,,,TRAIN_DEV,False,True,True
+D_65e9c78cc3179036,A,,,,TRAIN_DEV,False,True,True
+D_4322c4cdf5c8fe4f,A,,,,TRAIN_DEV,False,True,True
+D_2d3e581c360f3686,X,,,,TRAIN_DEV,False,True,True
+D_29fd2d28f5548539,E,,,,TRAIN_DEV,False,True,True
+D_57758c45490e1186,A,,,,TRAIN_DEV,False,True,True
+D_a05c5a8f9a013285,A,,,,TRAIN_DEV,False,True,True
+D_55b709671d461bf3,E,,,,TRAIN_DEV,False,True,True
+D_b4f82200169d6458,A,,,,TRAIN_DEV,False,True,True
+D_0171f496679d909d,B,,,,TRAIN_DEV,False,True,True
+D_59bcdb05416fc3aa,E,,,,TRAIN_DEV,False,True,True
+D_ad4a6bc1cb0fb5c4,E,,,,TRAIN_DEV,False,True,True
+D_b4712d8152dafcff,B,,,,TRAIN_DEV,False,True,True
+D_60593ad66a87c884,B,,,,TRAIN_DEV,False,True,True
+D_ca3c868b72d2dfcf,D,,,,TRAIN_DEV,False,True,True
+D_a2d3e1f36676a8b6,A,,,,TRAIN_DEV,False,True,True
+D_bd9e0b3885cdd294,X,,,,TRAIN_DEV,False,True,True
+D_3d17bcf2a9062fd3,A,,,,TRAIN_DEV,False,True,True
+D_4571bf637247c40e,A,,,,TRAIN_DEV,False,True,True
+D_333c0f8a059d9f82,A,,,,TRAIN_DEV,False,True,True
+D_df10fa5eec64cb8d,A,,,,TRAIN_DEV,False,True,True
+D_b2cbe9b1ad2275dd,A,,,,TRAIN_DEV,False,True,True
+D_0634001511bee548,X,,,,TRAIN_DEV,False,True,True
+D_ab3310900819be4e,D,,,,TRAIN_DEV,False,True,True
+D_cd758e9841cca929,B,,,,TRAIN_DEV,False,True,True
+D_d73a0c43c80df3fc,A,,,,TRAIN_DEV,False,True,True
+D_485b8c5a46e6bffa,A,,,,TRAIN_DEV,False,True,True
+D_84fd89646f6878b7,A,,2017,2017.0,TRAIN_DEV,False,False,True
+D_6992b894205f370f,D,,,,TRAIN_DEV,False,True,True
+D_96e1c3bd1b63aff2,B,,,,TRAIN_DEV,False,True,True
+D_2702791d676edca1,D,,,,TRAIN_DEV,False,True,True
+D_fffe5e93f6948209,X,,,,TRAIN_DEV,False,True,True
+D_26709c290f7994a3,A,,,,TRAIN_DEV,False,True,True
+D_fdc08fe28cd7f0a1,X,,,,TRAIN_DEV,False,True,True
+D_8b720e1cbf83f224,A,,,,TRAIN_DEV,False,True,True
+D_dc8e6853145bbd11,X,,,,TRAIN_DEV,False,True,True
+D_037c4ef587373a6c,D,,,,TRAIN_DEV,False,True,True
+D_7c847694bbfff845,X,,,,TRAIN_DEV,False,True,True
+D_8cc267e68066aa17,A,,,,TRAIN_DEV,False,True,True
+D_ca603812be96f67a,A,,,,TRAIN_DEV,False,True,True
+D_769180060e0cdf5b,A,,,,TRAIN_DEV,False,True,True
+D_a9730688a2d7a338,D,,,,TRAIN_DEV,False,True,True
+D_42e07d3292c3c28b,A,,,,TRAIN_DEV,False,True,True
+D_51a011ded8f75af0,C,,,,TRAIN_DEV,False,True,True
+D_68ed5d26665e5452,A,,,,TRAIN_DEV,False,True,True
+3,A,Use of a Biostimulant to Mitigate the Effects of Excess Salinity in Soil and Irrigation Water in Tomato Plants,2023,2023.0,TRAIN_DEV,False,False,True
+D_32b9fbeca86cb72f,A,,,,TRAIN_DEV,False,True,True
+D_67691b09aedf49e1,A,,,,TRAIN_DEV,False,True,True
+D_8e30861dfe2c4691,B,,,,TRAIN_DEV,False,True,True
+156,B,Comparative proteomic analysis for revealing the advantage mechanisms of salt-tolerant tomato ( <i>Solanum lycoperscium</i> ),2022,2022.0,TRAIN_DEV,False,False,True
+D_b6d0eab495b617d5,B,,,,TRAIN_DEV,False,True,True
+D_2c53362d3a8cd120,A,,,,TRAIN_DEV,False,True,True
+D_9a18796d1d06aab3,A,,,,TRAIN_DEV,False,True,True
+D_164bf2d74252fb8b,D,,,,TRAIN_DEV,False,True,True
+D_f088ea8be2997293,X,,,,TRAIN_DEV,False,True,True
+D_ff98d6714c52bc7e,B,,,,TRAIN_DEV,False,True,True
+D_2cc4aebe9a1c66ee,X,,,,TRAIN_DEV,False,True,True
+D_970b44d5e5b6e75c,A,,,,TRAIN_DEV,False,True,True
+D_89e0eaf0b5e3d4c4,A,,,,TRAIN_DEV,False,True,True
+D_7672a818eabe821b,B,,,,TRAIN_DEV,False,True,True
+D_d7a3f675de77d808,B,,,,TRAIN_DEV,False,True,True
+D_9d3f0f4b1f302eab,B,,,,TRAIN_DEV,False,True,True
+D_e166ff7eadc506bb,A,,,,TRAIN_DEV,False,True,True
+D_d437dc22e124102a,B,,,,TRAIN_DEV,False,True,True
+D_17652f5176fd21e2,B,,,,TRAIN_DEV,False,True,True
+D_da7e7de76438016f,D,,,,TRAIN_DEV,False,True,True
+D_5a83d75814bb6a77,E,,,,TRAIN_DEV,False,True,True
+D_37b8fbe8ca109ad3,C,,,,TRAIN_DEV,False,True,True
+D_8cde50164c7dff6f,A,,,,TRAIN_DEV,False,True,True
+D_d044f433c14f8162,X,,,,TRAIN_DEV,False,True,True
+D_6af7b22cb5185837,B,,,,TRAIN_DEV,False,True,True
+D_58588b3ac1277c44,A,,,,TRAIN_DEV,False,True,True
+D_4f4ed7862dc1744f,D,,,,TRAIN_DEV,False,True,True
+D_2602f034cd834d29,A,,,,TRAIN_DEV,False,True,True
+D_b205610597d43dda,A,,,,TRAIN_DEV,False,True,True
+D_366d799918128863,A,,,,TRAIN_DEV,False,True,True
+D_ee5f66aa379c82a6,E,,,,TRAIN_DEV,False,True,True
+D_b5c26654c45e9c07,C,,,,TRAIN_DEV,False,True,True
+D_2163ffa1e2913fd5,A,,,,TRAIN_DEV,False,True,True
+D_365a858192046a57,B,,,,TRAIN_DEV,False,True,True
+D_c99d8fea76812bd2,A,,,,TRAIN_DEV,False,True,True
+D_c13f109ea430c545,B,,,,TRAIN_DEV,False,True,True
+D_65879546a1cd418b,B,,,,TRAIN_DEV,False,True,True
+D_588333ad04d00284,B,,,,TRAIN_DEV,False,True,True
+D_8c5eb3ebcab25758,A,,,,TRAIN_DEV,False,True,True
+D_e5117bbb0d8b91ba,X,,,,TRAIN_DEV,False,True,True
+D_a9572f9e33a2af52,A,,,,TRAIN_DEV,False,True,True
+D_59e850b9d6e676cf,A,,,,TRAIN_DEV,False,True,True
+D_f66e64aa2b4bc5de,A,,,,TRAIN_DEV,False,True,True
+D_30442a30ebb05763,A,,,,TRAIN_DEV,False,True,True
+D_724d1bb67706c043,B,,,,TRAIN_DEV,False,True,True
+D_66981341d1bf892f,A,,,,TRAIN_DEV,False,True,True
+D_b02b828b78a22a24,E,,,,TRAIN_DEV,False,True,True
+D_5f6f9a861b76ff1b,B,,,,TRAIN_DEV,False,True,True
+D_21432d4777034e64,A,,,,TRAIN_DEV,False,True,True
+D_709fc45d6c583276,A,,2019,2019.0,TRAIN_DEV,False,False,True
+D_213d8167c8ff9226,D,,,,TRAIN_DEV,False,True,True
+D_3f660f170f1ac784,B,,,,TRAIN_DEV,False,True,True
+D_f7ed85eb479781c3,A,,,,TRAIN_DEV,False,True,True
+D_b39590286102fb6c,X,,,,TRAIN_DEV,False,True,True
+D_45e13ebae840bf7c,B,Oxidative Stress and Antioxidant Enzyme Activities in Tomato (Solanum lycopersicum) Plants Grown at Two Different Light Intensities,2023,2023.0,TRAIN_DEV,False,False,True
+D_ff446bf56b74befb,A,,,,TRAIN_DEV,False,True,True
+D_648c9ca79caf2e1c,B,,,,TRAIN_DEV,False,True,True
+D_b6a9b43f30fb614e,X,,,,TRAIN_DEV,False,True,True
+D_89c315fced69810a,E,,,,TRAIN_DEV,False,True,True
+D_22f02d8d607692e5,A,,,,TRAIN_DEV,False,True,True
+D_1e0a46270f4a49df,D,,,,TRAIN_DEV,False,True,True
+D_c1c16c98ef3973e8,B,,,,TRAIN_DEV,False,True,True
+D_3beb7e330b8e34a3,B,,,,TRAIN_DEV,False,True,True
+D_fec4bf7d8af2cec4,A,,,,TRAIN_DEV,False,True,True
+D_df7383c08706abae,D,,,,TRAIN_DEV,False,True,True
+D_4123dd9a942cbfba,E,,,,TRAIN_DEV,False,True,True
+D_e64827cca4e59076,A,,,,TRAIN_DEV,False,True,True
+D_c5e42e9c2a213efa,E,,,,TRAIN_DEV,False,True,True
+D_4f31dbe4dc5497a1,A,,,,TRAIN_DEV,False,True,True
+D_038e7a716ed041a1,B,,,,TRAIN_DEV,False,True,True
+D_4bd6b553d62ded86,B,,,,TRAIN_DEV,False,True,True
+D_9ca167016d23d661,X,,,,TRAIN_DEV,False,True,True
+D_4e0512ab751125b2,B,,,,TRAIN_DEV,False,True,True
+D_9dbe3bce61d247d7,E,,,,TRAIN_DEV,False,True,True
+D_df078cbedc683378,X,,,,TRAIN_DEV,False,True,True
+D_65291375e3fa8a54,B,,,,TRAIN_DEV,False,True,True
+D_65ecc8f2d338c2ac,A,,,,TRAIN_DEV,False,True,True
+D_08878d2975c273c9,X,,,,TRAIN_DEV,False,True,True
+D_d6200055f581ac4e,A,,,,TRAIN_DEV,False,True,True
+U_71d15c10fa756deb,A,"Effect of Saline Water Irrigation, Humic Acid and Salicylic Acid on Soil Properties, Yield Attributes and Yield of Tomato (Lycopersicon esculentum Mill.)",2017,2017.0,TRAIN_DEV,False,False,True
+D_068b862524c2c34a,A,,,,TRAIN_DEV,False,True,True
+D_418501cb571c2f7c,D,,,,TRAIN_DEV,False,True,True
+D_9d726e61cf011f9d,A,,,,TRAIN_DEV,False,True,True
+D_8dbd2c99652322d8,B,,,,TRAIN_DEV,False,True,True
+D_f46311cd3b181a0d,B,,,,TRAIN_DEV,False,True,True
+D_bf51f297c649c62e,A,,,,TRAIN_DEV,False,True,True
+D_b7a1468c4596196f,B,,,,TRAIN_DEV,False,True,True
+D_391400b8b2c0bef3,B,,,,TRAIN_DEV,False,True,True
+D_dc8c35fca802eecb,A,,,,TRAIN_DEV,False,True,True
+D_21870a2179b5358b,B,,,,TRAIN_DEV,False,True,True
+D_0d12b666585ca1fe,X,,2021,2021.0,TRAIN_DEV,False,False,True
+D_e93d5de88212d4a9,A,,,,TRAIN_DEV,False,True,True
+D_5155a8d2e79d4fcf,B,,,,TRAIN_DEV,False,True,True
+D_d46d77e700fa1dbd,A,,,,TRAIN_DEV,False,True,True
+D_cc89faefe8a91e65,B,,,,TRAIN_DEV,False,True,True
+D_9a28e2ee528698d4,B,,,,TRAIN_DEV,False,True,True
+D_d9bd6a7914fbec04,B,,,,TRAIN_DEV,False,True,True
+D_e983fb6a304d3bd6,A,,,,TRAIN_DEV,False,True,True
+D_cc71213b3af3c337,A,,,,TRAIN_DEV,False,True,True
+D_4107493ab7fe752a,B,,,,TRAIN_DEV,False,True,True
+D_056bc8688646b3b1,B,,,,TRAIN_DEV,False,True,True
+D_74bf503b398145c8,X,,,,TRAIN_DEV,False,True,True
+D_dbfc796f615151b1,A,,,,TRAIN_DEV,False,True,True
+D_46900f502be913e0,A,,,,TRAIN_DEV,False,True,True
+D_1f3dfb42727890f2,A,,,,TRAIN_DEV,False,True,True
+D_5000a3cc1790611c,B,,,,TRAIN_DEV,False,True,True
+D_85b873965eff17b0,A,,,,TRAIN_DEV,False,True,True
+D_ed202fd4ac10ca5f,A,,,,TRAIN_DEV,False,True,True
+D_9df0829ce32618d4,A,,,,TRAIN_DEV,False,True,True
+D_ab86453f2e9f7c87,D,,,,TRAIN_DEV,False,True,True
+D_e95b5951c1b984e4,E,,,,TRAIN_DEV,False,True,True
+D_a7c1959e21773292,A,,,,TRAIN_DEV,False,True,True
+D_11646cc536361f0c,D,,,,TRAIN_DEV,False,True,True
+D_3a8befa8fa7cb22d,A,,,,TRAIN_DEV,False,True,True
+D_c7e4be691469daca,C,,,,TRAIN_DEV,False,True,True
+D_7925359f3b2ebf8b,A,,,,TRAIN_DEV,False,True,True
+67,X,"Isolation and characterization of plant growth promoting bacteria (PGPB) from Larrea divaricata Cav., with potential use in phytoremediation of mining soils",2023,2023.0,TRAIN_DEV,False,False,True
+D_724dcede8e45819c,C,,,,TRAIN_DEV,False,True,True
+D_07018b05eb644b58,B,,,,TRAIN_DEV,False,True,True
+D_8346f68bc7632d9b,A,,,,TRAIN_DEV,False,True,True
+D_4aba75430c015ed8,B,,,,TRAIN_DEV,False,True,True
+D_7885f42a29464ee5,A,,,,TRAIN_DEV,False,True,True
+D_d9da74ba4cd1bc89,A,,,,TRAIN_DEV,False,True,True
+D_170f9d7067a45ac2,A,,,,TRAIN_DEV,False,True,True
+D_32e81ffc3b6ef9ab,B,,,,TRAIN_DEV,False,True,True
+D_dc96693afdb1ec1a,D,,,,TRAIN_DEV,False,True,True
+D_6d119274db33dfb0,A,,,,TRAIN_DEV,False,True,True
+D_04fa19ad49a5a820,A,,,,TRAIN_DEV,False,True,True
+D_263898b4b94e4a8d,B,,,,TRAIN_DEV,False,True,True
+D_a552d1718473c512,C,,,,TRAIN_DEV,False,True,True
+D_dd7c82f0d09468db,A,,2016,2016.0,TRAIN_DEV,False,False,True
+D_b6c5c9006d7d17a2,A,,,,TRAIN_DEV,False,True,True
+D_2aa224159f57d828,B,,,,TRAIN_DEV,False,True,True
+D_1fe7b5b306de59d5,X,,,,TRAIN_DEV,False,True,True
+D_66e91145909bfe4a,B,,,,TRAIN_DEV,False,True,True
+D_33dc45ffc8569da7,B,,,,TRAIN_DEV,False,True,True
+D_8c0779cbe66af30d,A,,,,TRAIN_DEV,False,True,True
+D_730e2694ab856cd2,A,,,,TRAIN_DEV,False,True,True
+D_a11d236e349dd6c6,B,,,,TRAIN_DEV,False,True,True
+D_4b4f2119a7ee5348,A,,,,TRAIN_DEV,False,True,True
+D_48fd3707cc1119dd,A,,,,TRAIN_DEV,False,True,True
+D_53b3355a3fcece55,B,,,,TRAIN_DEV,False,True,True
+D_90c89234869ad0ab,C,,,,TRAIN_DEV,False,True,True
+D_fdf94c23ed25d88b,B,,,,TRAIN_DEV,False,True,True
+D_9c2da1488b39b08c,A,,,,TRAIN_DEV,False,True,True
+D_165bb8fc739da3d9,B,,,,TRAIN_DEV,False,True,True
+U_9725cc64cb5e96e5,X,Response of Column Size and Plant Geometry on Yield and its Components on Strawberry under Soilless Cultivation,,,TRAIN_DEV,False,True,True
+D_ac3562263157bdc4,B,,,,TRAIN_DEV,False,True,True
+D_a0f9f3ebcc4776ee,A,,,,TRAIN_DEV,False,True,True
+D_b4e6dea25e2ba604,B,,,,TRAIN_DEV,False,True,True
+D_f3c00040a8fabdde,A,,,,TRAIN_DEV,False,True,True
+D_48f99795a500094e,A,,,,TRAIN_DEV,False,True,True
+D_71f54641804128b2,A,,2023,2023.0,TRAIN_DEV,False,False,True
+D_5af6d0d9f052e882,D,,,,TRAIN_DEV,False,True,True
+D_b3d8c72d3236ab93,B,,,,TRAIN_DEV,False,True,True
+D_f63d563a0e20e0fd,A,,,,TRAIN_DEV,False,True,True
+D_5e44653c6f507519,B,,2011,2011.0,TRAIN_DEV,False,False,True
+D_20a634225c88d15a,A,,,,TRAIN_DEV,False,True,True
+D_78783d9b5106cc04,D,,,,TRAIN_DEV,False,True,True
+D_586ee818323e7698,B,,,,TRAIN_DEV,False,True,True
+D_172c4382e3289305,X,,,,TRAIN_DEV,False,True,True
+D_20a34795f0819025,B,,,,TRAIN_DEV,False,True,True
+D_516ff520e602b130,D,,,,TRAIN_DEV,False,True,True
+D_d662dd4e64acac3c,E,,,,TRAIN_DEV,False,True,True
+D_1a1147c7d025f54b,A,,,,TRAIN_DEV,False,True,True
+D_c4b8b3a7e90cbed8,X,,,,TRAIN_DEV,False,True,True
+D_9373a0def0e18f2b,B,,,,TRAIN_DEV,False,True,True
+D_6796ed3001ca552b,A,,,,TRAIN_DEV,False,True,True
+D_a73f187a90aa081a,C,,,,TRAIN_DEV,False,True,True
+D_624b082fb2c061f5,A,,,,TRAIN_DEV,False,True,True
+D_03df3afe3b847975,A,,,,TRAIN_DEV,False,True,True
+D_1d9e5ca6ada3d848,A,,,,TRAIN_DEV,False,True,True
+D_840434105406cc23,B,,,,TRAIN_DEV,False,True,True
+D_65238a533cf95214,A,,,,TRAIN_DEV,False,True,True
+D_57eb16422067ad55,A,,,,TRAIN_DEV,False,True,True
+D_88244e859ef36423,A,,,,TRAIN_DEV,False,True,True
+D_a4bd07a60ee87b06,E,,,,TRAIN_DEV,False,True,True
+299,A,Positive impact of vermicompost leachate on salt stress resistance in tomato (Solanum lycopersicum L.) at the seedling stage: a phytohormonal approach,2020,2020.0,TRAIN_DEV,False,False,True
+D_24fe4181e5a0c693,A,,,,TRAIN_DEV,False,True,True
+D_7d909539de117437,A,,,,TRAIN_DEV,False,True,True
+D_9e519f5d055ede01,A,,,,TRAIN_DEV,False,True,True
+D_809c550837250ab5,D,,,,TRAIN_DEV,False,True,True
+D_326e33805de720cc,X,,,,TRAIN_DEV,False,True,True
+D_21039dcd27f07732,A,,,,TRAIN_DEV,False,True,True
+D_c734b354a0e9c1b6,A,,,,TRAIN_DEV,False,True,True
+D_8a246bc169c4b812,A,,,,TRAIN_DEV,False,True,True
+D_0783aeacf190137b,A,,,,TRAIN_DEV,False,True,True
+D_61d37876d6853fba,A,,,,TRAIN_DEV,False,True,True
+D_742ec91a1bdc6239,A,,,,TRAIN_DEV,False,True,True
+D_cea21198415e9edf,B,,,,TRAIN_DEV,False,True,True
+D_19afb23b32e7648a,A,,,,TRAIN_DEV,False,True,True
+D_66eea91a9536ad2d,B,,,,TRAIN_DEV,False,True,True
+D_c344442e44646bf8,B,,,,TRAIN_DEV,False,True,True
+D_5fc07e3dcae68bf5,C,,,,TRAIN_DEV,False,True,True
+D_3a7ef8a755a975c3,X,,,,TRAIN_DEV,False,True,True
+D_73b14cffc927fd88,B,,,,TRAIN_DEV,False,True,True
+D_61bafda8e5809db9,A,,,,TRAIN_DEV,False,True,True
+D_accf4f671034f2b2,C,,,,TRAIN_DEV,False,True,True
+D_c4aa723036c96ea6,D,,,,TRAIN_DEV,False,True,True
+D_26b4090205bf9820,B,,,,TRAIN_DEV,False,True,True
+D_e1b3585dcc281db9,X,,,,TRAIN_DEV,False,True,True
+D_4d51d3ce1ab3c150,C,,,,TRAIN_DEV,False,True,True
+D_b067a50322ba8f21,A,,,,TRAIN_DEV,False,True,True
+D_5bfa54dd469be771,A,,,,TRAIN_DEV,False,True,True
+D_93fbb97a16e235c5,E,,,,TRAIN_DEV,False,True,True
+D_bd121f9eb64e043f,B,,,,TRAIN_DEV,False,True,True
+U_88b522e8a2fb57dd,A,Alleviation of Salinity Effects on Tomato Plants by Application of Amino Acids and Growth Regulators,2009,2009.0,TRAIN_DEV,False,False,True
+D_2423b3aa1d392fc9,A,,,,TRAIN_DEV,False,True,True
+D_099c004d2f56d0b7,B,,,,TRAIN_DEV,False,True,True
+D_f3f7d436ab5a1d2b,A,,,,TRAIN_DEV,False,True,True
+D_6b5d82abb9f7e388,A,,,,TRAIN_DEV,False,True,True
+D_e30d13f89cf90280,X,,,,TRAIN_DEV,False,True,True
+D_fd0eac9cc1b5ecc6,A,,,,TRAIN_DEV,False,True,True
+D_983d830aa35ba3a1,D,,,,TRAIN_DEV,False,True,True
+D_952eb99fc48d3753,A,,,,TRAIN_DEV,False,True,True
+D_5d80a7d3f5c04f31,B,,,,TRAIN_DEV,False,True,True
+D_5dc9a77fcf17ca00,A,,,,TRAIN_DEV,False,True,True
+D_3f9e1bb0e75da6f9,B,,,,TRAIN_DEV,False,True,True
+D_678528cc64c1c694,B,,,,TRAIN_DEV,False,True,True
+D_57114e77b436a364,D,,,,TRAIN_DEV,False,True,True
+D_4b68d57c0b0223a5,A,,,,TRAIN_DEV,False,True,True
+D_db2d428117b8162a,B,,,,TRAIN_DEV,False,True,True
+D_359d7b7024bfccb0,E,,,,TRAIN_DEV,False,True,True
+D_3e6264781e834fe7,B,,,,TRAIN_DEV,False,True,True
+D_02789d91069fe949,A,,,,TRAIN_DEV,False,True,True
+D_38e92013c2363d55,X,,,,TRAIN_DEV,False,True,True
+D_174774a4b9476fb1,A,,,,TRAIN_DEV,False,True,True
+D_cb128ca2cee42da2,A,,,,TRAIN_DEV,False,True,True
+D_0831319947e6b12b,A,,,,TRAIN_DEV,False,True,True
+D_0816da0991c4eccd,C,,,,TRAIN_DEV,False,True,True
+D_a9f689868e84be41,B,,,,TRAIN_DEV,False,True,True
+D_e8e2e6fbeb301530,A,,,,TRAIN_DEV,False,True,True
+D_b7296ee065e59ceb,B,,,,TRAIN_DEV,False,True,True
+D_1edda9749fde9c6f,X,,,,TRAIN_DEV,False,True,True
+D_432a1bdd337a893c,A,,,,TRAIN_DEV,False,True,True
+D_736e442fb523fc42,B,,,,TRAIN_DEV,False,True,True
+D_10a69f5b9d9fb729,C,,,,TRAIN_DEV,False,True,True
+D_b1b857dcbc1c011f,A,,,,TRAIN_DEV,False,True,True
+D_f0c856434f233c88,D,,,,TRAIN_DEV,False,True,True
+D_6420c0d8f987a734,B,,,,TRAIN_DEV,False,True,True
+D_8dc32822735efca1,A,,,,TRAIN_DEV,False,True,True
+D_8c3c80af1fb0ac53,B,,,,TRAIN_DEV,False,True,True
+D_4b61a9e25558c481,X,,,,TRAIN_DEV,False,True,True
+D_33aabb203e53e111,A,,,,TRAIN_DEV,False,True,True
+D_8a65adbe28d8386e,B,,,,TRAIN_DEV,False,True,True
+D_63f052dff7c3e9e2,X,,,,TRAIN_DEV,False,True,True
+D_c8f05b000606bcbe,A,,,,TRAIN_DEV,False,True,True
+D_0721661e6f2c6c14,E,,,,TRAIN_DEV,False,True,True
+D_b51fc3109b0a8785,A,,,,TRAIN_DEV,False,True,True
+D_a66b1014dc3e2a3b,D,,,,TRAIN_DEV,False,True,True
+D_eb2214ac1f92b529,A,,,,TRAIN_DEV,False,True,True
+D_8001a5a9a7f243bb,A,,,,TRAIN_DEV,False,True,True
+D_aa7539bb279048db,A,,,,TRAIN_DEV,False,True,True
+D_cceef95351488659,B,,,,TRAIN_DEV,False,True,True
+D_297c177c9e73b466,A,,,,TRAIN_DEV,False,True,True
+D_33219df014487d07,A,,,,TRAIN_DEV,False,True,True
+D_47c10b6c0f149b57,B,,,,TRAIN_DEV,False,True,True
+D_35ec9cd9558f3e38,A,,,,TRAIN_DEV,False,True,True
+D_474ffe86869a85b8,A,,,,TRAIN_DEV,False,True,True
+D_1d6697ff2e11061e,B,,,,TRAIN_DEV,False,True,True
+D_b711bb82e78aaa0d,A,,,,TRAIN_DEV,False,True,True
+D_e7b5be80385b2db0,B,,,,TRAIN_DEV,False,True,True
+D_fd1c252f54be4c53,A,,,,TRAIN_DEV,False,True,True
+D_7d5c5268cfa6afbd,X,,,,TRAIN_DEV,False,True,True
+D_80d362193c1d74a9,A,,,,TRAIN_DEV,False,True,True
+D_e00f8a641457002a,A,,,,TRAIN_DEV,False,True,True
+D_02c169e1e8857349,A,,,,TRAIN_DEV,False,True,True
+D_01bc502673966121,C,,,,TRAIN_DEV,False,True,True
+D_dbf2abb6033ac49b,A,,,,TRAIN_DEV,False,True,True
+D_ee43aa8967ed009a,A,,,,TRAIN_DEV,False,True,True
+D_ae76d2693002105e,A,,,,TRAIN_DEV,False,True,True
+D_a7d48f360dddfde0,A,,,,TRAIN_DEV,False,True,True
+D_f4b2f29f62d1224f,D,,,,TRAIN_DEV,False,True,True
+D_03f7abea7f606f2b,A,,,,TRAIN_DEV,False,True,True
+D_2f1faa68c58bd2d5,A,,,,TRAIN_DEV,False,True,True
+8,A,Halotolerant biofilm-producing rhizobacteria mitigate seawater-induced salt stress and promote growth of tomato,2022,2022.0,TRAIN_DEV,False,False,True
+58,A,Mycorrhizal symbiosis-induced abiotic stress mitigation through phosphate transporters in Solanum lycopersicum L,2023,2023.0,TRAIN_DEV,False,False,True
+228,B,Functional analysis of tomato CHIP ubiquitin E3 ligase in heat tolerance,2021,2021.0,TRAIN_DEV,False,False,True
+266,B,Conditioned soils reveal plant-selected microbial communities that impact plant drought response,2021,2021.0,TRAIN_DEV,False,False,True
+268,A,Acclimation with humic acids enhances maize and tomato tolerance to salinity,2021,2021.0,TRAIN_DEV,False,False,True
+270,X,Gene co-expression analysis of tomato seed maturation reveals tissue-specific regulatory networks and hubs associated with the acquisition of desiccation tolerance and seed vigour,2021,2021.0,TRAIN_DEV,False,False,True
+279,A,Evaluation of Pseudomonas sp. for its multifarious plant growth promoting potential and its ability to alleviate biotic and abiotic stress in tomato (Solanum lycopersicum) plants,2020,2020.0,TRAIN_DEV,False,False,True
+324,A,Antarctic root endophytes improve physiological performance and yield in crops under salt stress by enhanced energy production and Na+ sequestration,2020,2020.0,TRAIN_DEV,False,False,True
+327,A,Plant growth promoting rhizobacteria isolated from halophytes and drought-tolerant plants: genomic characterisation and exploration of phyto-beneficial traits,2020,2020.0,TRAIN_DEV,False,False,True
+340,E,Nitric oxide- induced AtAO3 differentially regulates plant defense and drought tolerance in Arabidopsis thaliana,2019,2019.0,TRAIN_DEV,False,False,True
+353,A,Indole-3-acetic-acid and ACC deaminase producing Leclercia adecarboxylata MO1 improves Solanum lycopersicum L. growth and salinity stress tolerance by endogenous secondary metabolites regulation,2019,2019.0,TRAIN_DEV,False,False,True
+372,E,Chloroplast proteome analysis of Nicotiana tabacum overexpressing TERF1 under drought stress condition,2018,2018.0,TRAIN_DEV,False,False,True
+381,B,The drought-tolerant Solanum pennellii regulates leaf water loss and induces genes involved in amino acid and ethylene/jasmonate metabolism under dehydration,2018,2018.0,TRAIN_DEV,False,False,True
+439,D,Transcriptome changes in Arabidopsis thaliana infected with Pseudomonas syringae during drought recovery,2017,2017.0,TRAIN_DEV,False,False,True
+456,B,Environmental and genetic effects on tomato seed metabolic balance and its association with germination vigor,2016,2016.0,TRAIN_DEV,False,False,True
+499,B,Tomato SR/CAMTA transcription factors SlSR1 and SlSR3L negatively regulate disease resistance response and SlSR1L positively modulates drought stress tolerance,2014,2014.0,TRAIN_DEV,False,False,True
+508,A,Reduction of photosynthetic sensitivity in response to abiotic stress in tomato is mediated by a new generation plant activator,2013,2013.0,TRAIN_DEV,False,False,True
+794,A,Induced Tolerance to Salinity Stress by Halotolerant Bacteria Bacillus aryabhattai H19-1 and B. mesonae H20-5 in Tomato Plants,2019,2019.0,TRAIN_DEV,False,False,True
+1011,X,Pseudomonas syringae pv. tomato hijacks the Arabidopsis abscisic acid signalling pathway to cause disease,2007,2007.0,TRAIN_DEV,False,False,True
+D_61325ec227d89e01,X,,,,TRAIN_DEV,False,True,True
+D_2478dd539d31c416,A,,,,TRAIN_DEV,False,True,True
+D_0e4b363eeb15d524,A,,,,TRAIN_DEV,False,True,True
+D_a33d27fd95bb8d5b,X,,,,TRAIN_DEV,False,True,True
+D_2e3875208f031bf2,A,,,,TRAIN_DEV,False,True,True
+D_44f31f531a722331,A,,,,TRAIN_DEV,False,True,True
+D_46697ecb35e894f5,A,,,,TRAIN_DEV,False,True,True
+D_16d49d3c029cab75,D,,,,TRAIN_DEV,False,True,True
+D_f8859a8a8c992c35,B,,,,TRAIN_DEV,False,True,True
+D_aa77b4c9785c9b19,A,,,,TRAIN_DEV,False,True,True
+D_0a257908d8db83b2,B,,,,TRAIN_DEV,False,True,True
+D_e92fdf66380ddc02,B,,,,TRAIN_DEV,False,True,True
+D_5b30a5882eb7ef8b,B,,,,TRAIN_DEV,False,True,True
+D_337cf5cac0890639,B,,,,TRAIN_DEV,False,True,True
+D_b8df9e940c58b83f,B,,,,TRAIN_DEV,False,True,True
+D_6454ac21b2fd0921,B,,,,TRAIN_DEV,False,True,True
+D_4f6f23217704b6a8,A,,,,TRAIN_DEV,False,True,True
+D_f885d616bda07c36,B,,,,TRAIN_DEV,False,True,True
+D_41194153ace953b6,D,,,,TRAIN_DEV,False,True,True
+D_8ba2f0c93943718c,B,,,,TRAIN_DEV,False,True,True
+D_0ba9463e61c020d0,E,,,,TRAIN_DEV,False,True,True
+D_cadd715939575160,B,,,,TRAIN_DEV,False,True,True
+D_f52ecbee39ee91d6,A,,,,TRAIN_DEV,False,True,True
+D_3820e62f48e751e4,A,,,,TRAIN_DEV,False,True,True
+D_c21fe13f44bdeae0,A,,,,TRAIN_DEV,False,True,True
+D_3ebb07c7ce61d491,B,,,,TRAIN_DEV,False,True,True
+D_05728c5f780bffed,D,,,,TRAIN_DEV,False,True,True
+D_afada9e5b9537c39,D,,,,TRAIN_DEV,False,True,True
+D_83d9ffe7dcd6a046,D,,,,TRAIN_DEV,False,True,True
+D_8e33b634065d9f3b,A,,,,TRAIN_DEV,False,True,True
+D_9690e7974c40cd62,A,,,,TRAIN_DEV,False,True,True
+D_2f834768624cb4bb,C,,,,TRAIN_DEV,False,True,True
+D_f0e9d12a068fc35a,X,,2022,2022.0,TRAIN_DEV,False,False,True
+D_bcdc9b0365acdcdb,B,,,,TRAIN_DEV,False,True,True
+D_cfe227bf2f26c5c8,A,,,,TRAIN_DEV,False,True,True
+D_b55aaba600ad8a09,B,,,,TRAIN_DEV,False,True,True
+D_49d3dce73aea6495,A,,,,TRAIN_DEV,False,True,True
+D_a5db24b75cb363fe,B,,,,TRAIN_DEV,False,True,True
+D_b9415bfb6c5bf606,B,,,,TRAIN_DEV,False,True,True
+D_970381da34c1cd69,X,,,,TRAIN_DEV,False,True,True
+D_ee9ba7468a4cbce8,D,,,,TRAIN_DEV,False,True,True
+231,A,,,,TRAIN_DEV,False,True,True
+D_143698ce9b7acfe2,E,,,,TRAIN_DEV,False,True,True
+D_e822b6c04e7b563b,E,,,,TRAIN_DEV,False,True,True
+D_dfab1b7267f505e2,B,,,,TRAIN_DEV,False,True,True
+D_93f0d18533bf3a8b,C,,,,TRAIN_DEV,False,True,True
+D_7c54522965e67b9c,A,,,,TRAIN_DEV,False,True,True
+1,A,Biostimulant activity of Galaxaura rugosa seaweed extracts against water deficit stress in tomato seedlings involves activation of ABA signaling,2023,2023.0,TRAIN_DEV,False,False,True
+4,A,Drought stress amelioration in tomato (Solanum lycopersicum L.) seedlings by biostimulant as regenerative agent,2023,2023.0,TRAIN_DEV,False,False,True
+5,A,The Role of Protein-Rich Extracts from Chondrus crispus as Biostimulant and in Enhancing Tolerance to Drought Stress in Tomato Plants,2023,2023.0,TRAIN_DEV,False,False,True
+6,A,The differential modulation of secondary metabolism induced by a protein hydrolysate and a seaweed extract in tomato plants under salinity,2023,2023.0,TRAIN_DEV,False,False,True
+7,A,Application of Biostimulants in Tomato Plants (Solanum lycopersicum) to Enhance Plant Growth and Salt Stress Tolerance,2022,2022.0,TRAIN_DEV,False,False,True
+9,A,The application of a biostimulant based on tannins affects root architecture and improves tolerance to salinity in tomato plants,2021,2021.0,TRAIN_DEV,False,False,True
+12,A,Biofilm Producing Rhizobacteria With Multiple Plant Growth-Promoting Traits Promote Growth of Tomato Under Water-Deficit Stress,2020,2020.0,TRAIN_DEV,False,False,True
+11,A,Ascophyllum nodosum Extract Biostimulant Processing and Its Impact on Enhancing Heat Stress Tolerance During Tomato Fruit Set,2020,2020.0,TRAIN_DEV,False,False,True
+13,A,The Association With Two Different Arbuscular Mycorrhizal Fungi Differently Affects Water Stress Tolerance in Tomato,2018,2018.0,TRAIN_DEV,False,False,True
+18,A,Alleviation of the adverse effects of NaCl stress on tomato seedlings (Solanum lycopersicum L.) by Trichoderma viride through the antioxidative defense system,2023,2023.0,TRAIN_DEV,False,False,True
+24,E,The effect of alginite on the growth and bioactivity of lettuce plants in vitro,2023,2023.0,TRAIN_DEV,False,False,True
+23,A,Drought tolerance of Aspergillus violaceofuscus and Bacillus licheniformis and their influence on tomato growth and potassium uptake in mica amended tropical soils under water-limiting conditions,2023,2023.0,TRAIN_DEV,False,False,True
+26,B,Genome-wide identification and characterization of ADH gene family and the expression under different abiotic stresses in tomato (Solanum lycopersicum L.),2023,2023.0,TRAIN_DEV,False,False,True
+34,A,Evaluation of the growth-inducing efficacy of various Bacillus species on the salt-stressed tomato (Lycopersicon esculentum Mill.),2023,2023.0,TRAIN_DEV,False,False,True
+31,B,Responses of tomato fruit water balance and xylem hydraulic property of pedicel and calyx to water deficit and salinity stress,2023,2023.0,TRAIN_DEV,False,False,True
+29,B,CRISPR-Cas9-based precise engineering of SlHyPRP1 protein towards multi-stress tolerance in tomato,2023,2023.0,TRAIN_DEV,False,False,True
+38,X,Sub-optimal temperatures lead to altered expression of stress-related genes and increased ‘Candidatus Liberibacter solanacearum’ accumulation in potato psyllid,2024,2024.0,TRAIN_DEV,True,False,False
+41,A,The Interactive Effects of Deficit Irrigation and Bacillus pumilus Inoculation on Growth and Physiology of Tomato Plant,2023,2023.0,TRAIN_DEV,False,False,True
+45,B,Effect of nitrogen application on enhancing high-temperature stress tolerance of tomato plants during the flowering and fruiting stage,2023,2023.0,TRAIN_DEV,False,False,True
+48,A,Physiological and Genetic Modifications Induced by Plant-Growth-Promoting Rhizobacteria (PGPR) in Tomato Plants under Moderate Water Stress,2023,2023.0,TRAIN_DEV,False,False,True
+54,A,Diverse plant promoting bacterial species differentially improve tomato plant fitness under water stress,2023,2023.0,TRAIN_DEV,False,False,True
+46,X,A new versatile peroxidase with extremophilic traits over-produced in MicroTom cell cultures,2023,2023.0,TRAIN_DEV,False,False,True
+52,C,Transcriptional analysis reveals induction of systemic resistance in tomato treated with Chlorella microalgae,2023,2023.0,TRAIN_DEV,False,False,True
+53,A,Different vegetal protein hydrolysates distinctively alleviate salinity stress in vegetable crops: A case study on tomato and lettuce,2023,2023.0,TRAIN_DEV,False,False,True
+56,B,A SNARE-like protein from Solanum lycopersicum increases salt tolerance by modulating vesicular trafficking in tomato,2023,2023.0,TRAIN_DEV,False,False,True
+65,C,The Effectiveness of Saline Soil Rhizobacteria from the Coast of North Konawe Regency in Increasing Seed Viability and Vigor of Tomato (Lycopersicum esculentum L.),2023,2023.0,TRAIN_DEV,False,False,True
+69,A,Small secreted peptides (SSPs) in tomato and their potential roles in drought stress response,2023,2023.0,TRAIN_DEV,False,False,True
+75,A,Fungal Endophytes Enhance Wheat and Tomato Drought Tolerance in Terms of Plant Growth and Biochemical Parameters,2023,2023.0,TRAIN_DEV,False,False,True
+74,A,Endophytic Streptomyces population induced by L-glutamic acid enhances plant resilience to abiotic stresses in tomato,2023,2023.0,TRAIN_DEV,False,False,True
+79,A,Organ-specific responses during acclimation of mycorrhizal and non-mycorrhizal tomato plants to a mild water stress reveal differential local and systemic hormonal and nutritional adjustments,2023,2023.0,TRAIN_DEV,False,False,True
+83,A,Protective role of Ascophyllum nodosum seaweed biomass conjugated organic minerals as therapeutic nutrients to enhance tomato plant grown under salinity stress,2025,2025.0,TRAIN_DEV,True,False,False
+84,A,Bioactive Metabolite Survey of Actinobacteria Showing Plant Growth Promoting Traits to Develop Novel Biofertilizers,2023,2023.0,TRAIN_DEV,False,False,True
+90,X,Biotechnological advances in Bacillus thuringiensis and its toxins: Recent updates,2023,2023.0,TRAIN_DEV,False,False,True
+92,A,Use of Yucca (Yucca schidigera) Extracts as Biostimulants to Promote Germination and Early Vigor and as Natural Fungicides,2023,2023.0,TRAIN_DEV,False,False,True
+96,X,"A chromosome-level genome assembly of <i>Solanum chilense</i> , a tomato wild relative associated with resistance to salinity and drought",2023,2023.0,TRAIN_DEV,False,False,True
+100,B,Transcriptome analysis showed that tomato-rootstock enhanced salt tolerance of grafted seedlings was accompanied by multiple metabolic processes and gene differences,2023,2023.0,TRAIN_DEV,False,False,True
+110,A,"Exogenous selenium promotes the growth of salt-stressed tomato seedlings by regulating ionic homeostasis, activation energy allocation and CO2 assimilation",2023,2023.0,TRAIN_DEV,False,False,True
+106,A,Microbiome engineering optimized by Antarctic microbiota to support a plant host under water deficit,2023,2023.0,TRAIN_DEV,False,False,True
+103,A,Impact of dark septate endophytes on salt stress alleviation of tomato plants,2023,2023.0,TRAIN_DEV,False,False,True
+115,A,Novel Trichoderma Isolates Alleviate Water Deficit Stress in Susceptible Tomato Genotypes,2022,2022.0,TRAIN_DEV,False,False,True
+130,X,Use of elicitors from macroalgae and microalgae in the management of pests and diseases in agriculture,2023,2023.0,TRAIN_DEV,False,False,True
+146,C,Simultaneous Nitrogen Removal and Plant Growth Promotion Using Salt-‍tolerant Denitrifying Bacteria in Agricultural Wastewater,2022,2022.0,TRAIN_DEV,False,False,True
+159,A,Effects of limited water supply on metabolite composition in tomato fruits (Solanum lycopersicum L.) in two soils with different nutrient conditions,2022,2022.0,TRAIN_DEV,False,False,True
+164,A,Habitat-adapted heterologous symbiont Salinispora arenicola promotes growth and alleviates salt stress in tomato crop plants,2022,2022.0,TRAIN_DEV,False,False,True
+170,A,Response to Inoculation with Arbuscular Mycorrhizal Fungi of Two Tomato (&amp;lt;i&amp;gt;Solanum lycopersicum&amp;lt;/i&amp;gt; L.) Varieties Subjected to Water Stress under Semi-Controlled Conditions,2022,2022.0,TRAIN_DEV,False,False,True
+189,A,New Biostimulants Screening Method for Crop Seedlings under Water Deficit Stress,2022,2022.0,TRAIN_DEV,False,False,True
+188,A,Response to Inoculation with Arbuscular Mycorrhizal Fungi of Two Tomato (&amp;lt;i&amp;gt;Solanum lycopersicum&amp;lt;/i&amp;gt; L.) Varieties Subjected to Salt Stress under Semi-Controlled Conditions,2022,2022.0,TRAIN_DEV,False,False,True
+198,A,Effect of Bacillus mesonae H20-5 Treatment on Rhizospheric Bacterial Community of Tomato Plants under Salinity Stress,2021,2021.0,TRAIN_DEV,False,False,True
+199,A,"On-farm reduced irrigation and fertilizer doses, and arbuscular mycorrhizal fungal inoculation improve water productivity in tomato production",2021,2021.0,TRAIN_DEV,False,False,True
+212,A,Protection of Photosynthesis by Halotolerant Staphylococcus sciuri ET101 in Tomato (Lycoperiscon esculentum) and Rice (Oryza sativa) Plants During Salinity Stress: Possible Interplay Between Carboxylation and Oxygenation in Stress Mitigation,2021,2021.0,TRAIN_DEV,False,False,True
+211,A,"Inter-Genera Colonization of Ocimum tenuiflorum Endophytes in Tomato and Their Complementary Effects on Na+/K+ Balance, Oxidative Stress Regulation, and Root Architecture Under Elevated Soil Salinity",2021,2021.0,TRAIN_DEV,False,False,True
+219,A,Transcriptional and Physiological Analyses to Assess the Effects of a Novel Biostimulant in Tomato,2022,2022.0,TRAIN_DEV,False,False,True
+216,X,Optimization of a food industry-waste-based medium for the production of the plant growth promoting microorganism Pseudomonas oryzihabitans PGP01 based on agro-food industries by-products,2021,2021.0,TRAIN_DEV,False,False,True
+217,A,Arbuscular Mycorrhizal Inoculation Enhances Endurance to Severe Heat Stress in Three Horticultural Crops,2021,2021.0,TRAIN_DEV,False,False,True
+240,A,The Bacillus zanthoxyli HS1 Strain Renders Vegetable Plants Resistant and Tolerant against Pathogen Infection and High Salinity Stress,2021,2021.0,TRAIN_DEV,False,False,True
+241,A,Salt Tolerance Mechanism of the Rhizosphere Bacterium JZ-GX1 and Its Effects on Tomato Seed Germination and Seedling Growth,2021,2021.0,TRAIN_DEV,False,False,True
+246,A,Integration of Phenomics and Metabolomics Datasets Reveals Different Mode of Action of Biostimulants Based on Protein Hydrolysates in Lactuca sativa L. and Solanum lycopersicum L. Under Salinity,2022,2022.0,TRAIN_DEV,False,False,True
+256,A,Bacterial Inoculants Mitigating Water Scarcity in Tomato: The Importance of Long-Term in vivo Experiments,2021,2021.0,TRAIN_DEV,False,False,True
+251,C,Low-cost production and application of lipopeptide for bioremediation and plant growth by Bacillus subtilis SNW3,2021,2021.0,TRAIN_DEV,False,False,True
+252,E,Transcriptome-wide and expression analysis of the NAC gene family in pepino ( <i>Solanum muricatum</i> ) during drought stress,2021,2021.0,TRAIN_DEV,False,False,True
+249,C,Bioprospecting of Beneficial Bacteria Traits Associated With Tomato Root in Greenhouse Environment Reveals That Sampling Sites Impact More Than the Root Compartment,2021,2021.0,TRAIN_DEV,False,False,True
+259,A,"Enhancement of plant growth, acclimatization, salt stress tolerance and verticillium wilt disease resistance using plant growth-promoting rhizobacteria (PGPR) associated with plum trees (Prunus domestica)",2022,2022.0,TRAIN_DEV,False,False,True
+264,A,Comparative Transcriptomics and Metabolomics Reveal an Intricate Priming Mechanism Involved in PGPR-Mediated Salt Tolerance in Tomato,2021,2021.0,TRAIN_DEV,False,False,True
+265,A,Rhizobacteria from ‘flowering desert’ events contribute to the mitigation of water scarcity stress during tomato seedling germination and growth,2021,2021.0,TRAIN_DEV,False,False,True
+281,A,"Influence of Mixed Substrate and Arbuscular Mycorrhizal Fungi on Photosynthetic Efficiency, Nutrient and Water Status and Yield in Tomato Plants Irrigated with Saline Reclaimed Waters",2020,2020.0,TRAIN_DEV,False,False,True
+283,A,Beneficial Endophytic Bacterial Populations Associated With Medicinal Plant Thymus vulgaris Alleviate Salt Stress and Confer Resistance to Fusarium oxysporum,2020,2020.0,TRAIN_DEV,False,False,True
+282,B,Using Tomato Recombinant Lines to Improve Plant Tolerance to Stress Combination Through a More Efficient Nitrogen Metabolism,2020,2020.0,TRAIN_DEV,False,False,True
+291,A,Selection of plant growth promoting rhizobacteria sharing suitable features to be commercially developed as biostimulant products,2021,2021.0,TRAIN_DEV,False,False,True
+304,A,"Gamma-aminobutyric acid (GABA) alleviates salt damage in tomato by modulating Na+ uptake, the GAD gene, amino acid synthesis and reactive oxygen species metabolism",2020,2020.0,TRAIN_DEV,False,False,True
+298,A,,,,TRAIN_DEV,False,True,True
+312,B,Phloem Exudate Protein Profiles during Drought and Recovery Reveal Abiotic Stress Responses in Tomato Vasculature,2020,2020.0,TRAIN_DEV,False,False,True
+315,A,"Silicon-induced thermotolerance in Solanum lycopersicum L. via activation of antioxidant system, heat shock proteins, and endogenous phytohormones",2020,2020.0,TRAIN_DEV,False,False,True
+329,B,Traditional Tomato Varieties Improve Fruit Quality Without Affecting Fruit Yield Under Moderate Salt Stress,2020,2020.0,TRAIN_DEV,False,False,True
+330,X,"Ethylene and RIPENING INHIBITOR Modulate Expression of SlHSP17.7A, B Class I Small Heat Shock Protein Genes During Tomato Fruit Ripening",2020,2020.0,TRAIN_DEV,False,False,True
+336,A,Differential expression of <i>AtWAKL10</i> in response to nitric oxide suggests a putative role in biotic and abiotic stress responses,2019,2019.0,TRAIN_DEV,False,False,True
+343,A,Atmospheric drought and low light impede mycorrhizal effects on leaf photosynthesis—a glasshouse study on tomato under naturally fluctuating environmental conditions,2019,2019.0,TRAIN_DEV,False,False,True
+349,A,Interaction of Tomato Genotypes and Arbuscular Mycorrhizal Fungi under Reduced Irrigation,2019,2019.0,TRAIN_DEV,False,False,True
+344,D,The Trichoderma harzianum Kelch Protein ThKEL1 Plays a Key Role in Root Colonization and the Induction of Systemic Defense in Brassicaceae Plants,2019,2019.0,TRAIN_DEV,False,False,True
+347,A,Transcriptomic Responses to Water Deficit and Nematode Infection in Mycorrhizal Tomato Roots,2019,2019.0,TRAIN_DEV,False,False,True
+368,A,Hormonal Effects of an Enzymatically Hydrolyzed Animal Protein-Based Biostimulant (Pepton) in Water-Stressed Tomato Plants,2019,2019.0,TRAIN_DEV,False,False,True
+367,A,The Production of ACC Deaminase and Trehalose by the Plant Growth Promoting Bacterium Pseudomonas sp. UW4 Synergistically Protect Tomato Plants Against Salt Stress,2019,2019.0,TRAIN_DEV,False,False,True
+379,A,Impacts of Paraburkholderia phytofirmans Strain PsJN on Tomato (Lycopersicon esculentum L.) Under High Temperature,2018,2018.0,TRAIN_DEV,False,False,True
+384,A,Arbuscular Mycorrhiza Alleviates Restrictions to Substrate Water Flow and Delays Transpiration Limitation to Stronger Drought in Tomato,2018,2018.0,TRAIN_DEV,False,False,True
+383,E,"Overexpression of SSBXoc, a Single-Stranded DNA-Binding Protein From Xanthomonas oryzae pv. oryzicola, Enhances Plant Growth and Disease and Salt Stress Tolerance in Transgenic Nicotiana benthamiana",2018,2018.0,TRAIN_DEV,False,False,True
+387,A,Regulatory Role of Silicon in Mediating Differential Stress Tolerance Responses in Two Contrasting Tomato Genotypes Under Osmotic Stress,2018,2018.0,TRAIN_DEV,False,False,True
+395,B,Plant-Mediated Effects of Water Deficit on the Performance of Tetranychus evansi on Tomato Drought-Adapted Accessions,2018,2018.0,TRAIN_DEV,False,False,True
+394,B,Identification and functional study of a mild allele of SlDELLA gene conferring the potential for improved yield in tomato,2018,2018.0,TRAIN_DEV,False,False,True
+393,D,Protection of Pepper Plants from Drought by Microbacterium sp. 3J1 by Modulation of the Plant's Glutamine and α-ketoglutarate Content: A Comparative Metabolomics Approach,2018,2018.0,TRAIN_DEV,False,False,True
+402,A,Proteomics of Heat-Stress and Ethylene-Mediated Thermotolerance Mechanisms in Tomato Pollen Grains,2018,2018.0,TRAIN_DEV,False,False,True
+405,E,"A Novel LncRNA, MuLnc1, Associated With Environmental Stress in Mulberry (Morus multicaulis)",2018,2018.0,TRAIN_DEV,False,False,True
+408,A,Screening for Fusarium Antagonistic Bacteria From Contrasting Niches Designated the Endophyte Bacillus halotolerans as Plant Warden Against Fusarium,2019,2019.0,TRAIN_DEV,False,False,True
+410,B,The Amino Acid Metabolic and Carbohydrate Metabolic Pathway Play Important Roles during Salt-Stress Response in Tomato,2017,2017.0,TRAIN_DEV,False,False,True
+411,A,"The Combination of Trichoderma harzianum and Chemical Fertilization Leads to the Deregulation of Phytohormone Networking, Preventing the Adaptive Responses of Tomato Plants to Salt Stress",2017,2017.0,TRAIN_DEV,False,False,True
+431,A,"Growing plants on oily, nutrient-poor soil using a native symbiotic fungus",2017,2017.0,TRAIN_DEV,False,False,True
+444,E,Drought Stress Predominantly Endures Arabidopsis thaliana to Pseudomonas syringae Infection,2016,2016.0,TRAIN_DEV,False,False,True
+445,A,Plant Drought Tolerance Enhancement by Trehalose Production of Desiccation-Tolerant Microorganisms,2016,2016.0,TRAIN_DEV,False,False,True
+450,A,Silicon Enhances Water Stress Tolerance by Improving Root Hydraulic Conductance in Solanum lycopersicum L.,2016,2016.0,TRAIN_DEV,False,False,True
+455,E,Expression of the Grape VqSTS21 Gene in Arabidopsis Confers Resistance to Osmotic Stress and Biotrophic Pathogens but Not Botrytis cinerea,2016,2016.0,TRAIN_DEV,False,False,True
+460,E,Glycan-binding F-box protein from Arabidopsis thaliana protects plants from Pseudomonas syringae infection,2016,2016.0,TRAIN_DEV,False,False,True
+462,E,Global Transcriptional Analysis Reveals Unique and Shared Responses in Arabidopsis thaliana Exposed to Combined Drought and Pathogen Stress,2016,2016.0,TRAIN_DEV,False,False,True
+473,B,"Tomato SlRbohB, a member of the NADPH oxidase family, is required for disease resistance against Botrytis cinerea and tolerance to drought stress",2015,2015.0,TRAIN_DEV,False,False,True
+474,A,Genome Analysis of Pseudomonas fluorescens PCL1751: A Rhizobacterium that Controls Root Diseases and Alleviates Salt Stress for Its Plant Host,2015,2015.0,TRAIN_DEV,False,False,True
+479,E,Arabidopsis Raf-Like Mitogen-Activated Protein Kinase Kinase Kinase Gene Raf43 Is Required for Tolerance to Multiple Abiotic Stresses,2015,2015.0,TRAIN_DEV,False,False,True
+487,A,Genome-Wide Identification of MAPKK and MAPKKK Gene Families in Tomato and Transcriptional Profiling Analysis during Development and Stress Response,2014,2014.0,TRAIN_DEV,False,False,True
+483,B,Co-silencing of tomato S-adenosylhomocysteine hydrolase genes confers increased immunity against Pseudomonas syringae pv. tomato DC3000 and enhanced tolerance to drought stress,2015,2015.0,TRAIN_DEV,False,False,True
+502,B,Tomato NAC Transcription Factor SlSRN1 Positively Regulates Defense Response against Biotic Stress but Negatively Regulates Abiotic Stress Response,2014,2014.0,TRAIN_DEV,False,False,True
+513,X,Genome-Wide Identification and Expression Analysis of Aquaporins in Tomato,2013,2013.0,TRAIN_DEV,False,False,True
+517,X,Measurement of fine root tissue density: a comparison of three methods reveals the potential of root dry matter content,2014,2014.0,TRAIN_DEV,False,False,True
+523,X,Defense Responses in Two Ecotypes of Lotus japonicus against Non-Pathogenic Pseudomonas syringae,2013,2013.0,TRAIN_DEV,False,False,True
+572,E,"Pepper pectin methylesterase inhibitor protein CaPMEI1 is required for antifungal activity, basal disease resistance and abiotic stress tolerance",2008,2008.0,TRAIN_DEV,False,False,True
+639,A,,,,TRAIN_DEV,False,True,True
+641,X,,,,TRAIN_DEV,False,True,True
+643,A,,,,TRAIN_DEV,False,True,True
+651,A,Investigation of Foliar L-Glutamic Application on the Resistance to the Capacity of the SC2121 Tomato Variety (Solanum lycopersicum L.) to Long-Term Salinity Stress,2023,2023.0,TRAIN_DEV,False,False,True
+685,A,The effect of different treatment durations with indole-3-acetic acid (IAA)-producing endophytic <i>Bacillus</i> spp. on tomato ‘Aicha’ under saline conditions,2022,2022.0,TRAIN_DEV,False,False,True
+703,E,,,,TRAIN_DEV,False,True,True
+709,X,,,,TRAIN_DEV,False,True,True
+724,A,,,,TRAIN_DEV,False,True,True
+725,B,Genome-wide identification and analyses of tomato ( <i>Solanum lycopersicum</i> L.) high-affinity nitrate transporter 2 ( <i>NRT2</i> ) family genes and their responses to drought and salinity,2021,2021.0,TRAIN_DEV,False,False,True
+742,A,Water Stress and Disruption of Mycorrhizae Induce Parallel Shifts in Phyllosphere Microbiome Composition,2021,2021.0,TRAIN_DEV,False,False,True
+755,A,Quality indices of tomato plant as affected by water stress conditions and chitosan application,2020,2020.0,TRAIN_DEV,False,False,True
+746,X,<i>In silico</i> characterization and expression profiles of zinc transporter-like (LOC100037509) gene of tomato,2020,2020.0,TRAIN_DEV,False,False,True
+764,A,,,,TRAIN_DEV,False,True,True
+796,B,,,,TRAIN_DEV,False,True,True
+798,D,,,,TRAIN_DEV,False,True,True
+806,A,,,,TRAIN_DEV,False,True,True
+849,A,Alteration of cell wall xylan acetylation triggers defense responses that counterbalance the immune deficiencies of plants impaired in the β‐subunit of the heterotrimeric G‐protein,2017,2017.0,TRAIN_DEV,False,False,True
+886,X,“Influence of Biosynthesized ZnO Nanoparticles from Labeo calbasu Skin Mucus on the Ripening of Tomato (Solanum lycopersicum)”,2015,2015.0,TRAIN_DEV,False,False,True
+1039,E,Isolation and Characterization of a cDNA Encoding Two Novel Heat-shock Factor OsHSF6 and OsHSF12 in Oryza Sativa L.,2005,2005.0,TRAIN_DEV,False,False,True
+983,B,Expression of dehydration responsive element-binding protein-3 (DREB3) under different abiotic stresses in tomato,2009,2009.0,TRAIN_DEV,False,False,True
+1132,B,Three tomato genes code for heat stress transcription factors with a region of remarkable homology to the DNA‐binding domain of the yeast HSF.,1990,1990.0,TRAIN_DEV,False,False,True
+1165,X,,,,TRAIN_DEV,False,True,True
+1173,X,,,,TRAIN_DEV,False,True,True
+D_787a2af6e69899c4,A,,,,TRAIN_DEV,False,True,True
+D_d68c73c76749b83e,A,,,,TRAIN_DEV,False,True,True
+D_0e62bf49f098dfeb,A,,,,TRAIN_DEV,False,True,True
+D_95b0af2580a66258,A,,,,TRAIN_DEV,False,True,True
+D_9c95d843082965e8,A,,,,TRAIN_DEV,False,True,True
+D_b0a8942065273a9c,A,,,,TRAIN_DEV,False,True,True
+D_5a3e9d3ee079d09f,A,,,,TRAIN_DEV,False,True,True
+D_c1de983a8bc94329,A,Antifungal potential evaluation and alleviation of salt stress in tomato seedlings by a halotolerant plant growth-promoting actinomycete Streptomyces sp. KLBMP5084,2020,2020.0,TRAIN_DEV,False,False,True
+D_1355d276aca26f45,A,Ethylene is involved in maintaining tomato (Solanum lycopersicum) pollen quality under heat-stress conditions,2012,2012.0,TRAIN_DEV,False,False,True
+D_9bc3fcf52e29fb63,A,Biostimulants increase the yield of greenhouse-grown tomato plants in summer under a tropical climate,2023,2023.0,TRAIN_DEV,False,False,True
+D_2bb54286c8a99432,A,Melatonin Pretreatment Confers Heat Tolerance and Repression of Heat-Induced Senescence in Tomato Through the Modulation of ABA- and GA-Mediated Pathways,2021,2021.0,TRAIN_DEV,False,False,True
+D_185e562e0e415b57,B,Tomato (Solanum lycopersicum L.) Genotypes Respond Differently to Long-Term Dry and Humid Heat Stress,2022,2022.0,TRAIN_DEV,False,False,True
+D_0e37b44dbe90b90e,B,"Transcriptional profiling of maturing tomato (Solanum lycopersicum L.) microspores reveals the involvement of heat shock proteins, ROS scavengers, hormones, and sugars in the heat stress response",2009,2009.0,TRAIN_DEV,False,False,True
+D_aab5aa809fb11806,A,Heat stress mitigation in tomato (Solanum lycopersicum L.) through foliar application of gibberellic acid,2022,2022.0,TRAIN_DEV,False,False,True
+D_f45ef3c87090bb3e,X,Enhancing salt stress tolerance in tomato plants (Solanum lycopersicum L.) through biostimulants,2026,2026.0,TRAIN_DEV,True,False,False
+D_a2212a2541890542,A,Alleviation of Heat Stress in Tomato by Exogenous Application of Sulfur,2021,2021.0,TRAIN_DEV,False,False,True
+D_bff47d9886be762e,B,Mitigating Natural Heat Stress for Tomato (Solanum lycopersicum L) Production through Management Techniques,2021,2021.0,TRAIN_DEV,False,False,True
+D_a69f787fb5c28c20,B,Response of tomato (Solanum lycopersicum) varieties to Clavibacter michiganensis subsp. michiganensis infection,2022,2022.0,TRAIN_DEV,False,False,True
+D_cf6cd1215622dc7f,A,Psychrotolerant Endophytic Pseudomonas sp. Strains OB155 and OS261 Induced Chilling Resistance in Tomato Plants (Solanum lycopersicum Mill.) by Activation of Their Antioxidant Capacity,2015,2015.0,TRAIN_DEV,False,False,True
+D_9cb8a8c091ad3bc2,A,Glutathione improves low temperature stress tolerance in pusa sheetal cultivar of Solanum lycopersicum,2022,2022.0,TRAIN_DEV,False,False,True
+D_617e9e4e3e89bbef,X,Genetic and Microbial Insights into Drought Stress Alleviation in Tomato (Solanum lycopersicum L.),2023,2023.0,TRAIN_DEV,False,False,True
+D_a4a66269e4ba6e94,A,Trichoderma Koningii enhances tolerance against thermal stress by regulating ROS metabolism in tomato (Solanum lycopersicum L.) plants,2021,2021.0,TRAIN_DEV,False,False,True
+U_d4eec571cbfcb3fb,D,Testing the efficacy of a microbial inoculant to increase cold tolerance in corn,2022,2022.0,TRAIN_DEV,False,False,True
+D_b18caa27db19781c,A,Transcriptomic and physiological approaches to decipher cold stress mitigation exerted by brown-seaweed extract application in tomato,2023,2023.0,TRAIN_DEV,False,False,True
+D_498e3ce09a74e11b,D,Exogenous application of nitric oxide donors regulates short-term flooding stress in soybean,2019,2019.0,TRAIN_DEV,False,False,True
+D_0a703b6b30ed1e25,D,Physiological mechanism of melatonin attenuating to osmotic stress tolerance in soybean seedlings,2023,2023.0,TRAIN_DEV,False,False,True
+D_836d2a4278d23e89,X,"Nitric Oxide, a Key Modulator in the Alleviation of Environmental Stress-Mediated Damage in Crop Plants: A Meta-Analysis",2023,2023.0,TRAIN_DEV,False,False,True
+D_ad5b9da5b900e905,A,Chilling Tolerance Enhancement in Tomato (Solanum lycopersicum) By Exogenous Application of Aspirin,2022,2022.0,TRAIN_DEV,False,False,True
+D_0bb850652a630ca5,A,Study on the impact of exogenously applied methyl jasmonate concentrations on Solanum lycopersicum under low temperature stress,2023,2023.0,TRAIN_DEV,False,False,True
+D_904ce53d1e43dab0,A,H2O2 mediates ALA-induced glutathione and ascorbate accumulation in the perception and resistance to oxidative stress in Solanum lycopersicum at low temperatures,2018,2018.0,TRAIN_DEV,False,False,True
+D_dc6e45898a1f703d,A,Exogenous melatonin ameliorates cold-induced damage in tomato plants,2017,2017.0,TRAIN_DEV,False,False,True
+D_c303f071ad670a91,A,Arbuscular Mycorrhizal Fungus Alleviates Chilling Stress by Boosting Redox Poise and Antioxidant Potential of Tomato Seedlings,2016,2016.0,TRAIN_DEV,False,False,True
+D_2675add5ca6d6e0e,A,Streptomyces sp. TOR3209 alleviates cold stress in tomato plants,2022,2022.0,TRAIN_DEV,False,False,True
+D_1c5e61d53e1d052e,A,Cold Stress Tolerance in Psychrotolerant Soil Bacteria and Their Conferred Chilling Resistance in Tomato (Solanum lycopersicum Mill.) under Low Temperatures,2016,2016.0,TRAIN_DEV,False,False,True
+D_6c1593736b0415f3,X,Role of Arbuscular Mycorrhizal Fungi in Plant Tolerance to Sub and Supra-Optimal Temperature Stress,2024,2024.0,TRAIN_DEV,True,False,False
+D_91ca68ea714905b4,X,Arbuscular Mycorrhizal Fungi in Alleviation of Cold Stress in Plants,2019,2019.0,TRAIN_DEV,False,False,True
+D_8fbe755828dfc8ed,B,Cold Stress Resistance of Tomato (Solanum lycopersicum) Seedlings Is Enhanced by Light Supplementation From Underneath the Canopy,2022,2022.0,TRAIN_DEV,False,False,True
+D_075586ace3b185bc,D,Role of arbuscular mycorrhiza in alleviating the effect of cold on the photosynthesis of cucumber seedlings,2019,2019.0,TRAIN_DEV,False,False,True
+D_f293a826969823ee,A,Mycorrhizal fungi induced activation of tomato defense system mitigates Fusarium wilt stress,2021,2021.0,TRAIN_DEV,False,False,True
+D_1ecf028c159fb9b5,A,Jasmonate Positively Regulates Cold Tolerance by Promoting ABA Biosynthesis in Tomato,2023,2023.0,TRAIN_DEV,False,False,True
+D_d2cc590a442913d8,A,"Rootstock Priming with Shikimic Acid and Streptomyces griseus for Growth, Productivity, Physio-Biochemical, and Anatomical Characterisation of Tomato Grown under Cold Stress",2022,2022.0,TRAIN_DEV,False,False,True
+D_5e05f517ab055eb2,A,Melatonin alleviates heat-induced damage of tomato seedlings by balancing redox homeostasis and modulating polyamine and nitric oxide biosynthesis,2019,2019.0,TRAIN_DEV,False,False,True
+D_52773094da40d63a,A,Melatonin mediates elevated carbon dioxide-induced photosynthesis and thermotolerance in tomato,2023,2023.0,TRAIN_DEV,False,False,True
+D_32e0cb3b550eaf5e,A,Exogenous Melatonin Alters Stomatal Regulation in Tomato Seedlings Subjected to Combined Heat and Drought Stress through Mechanisms Distinct from ABA Signaling,2023,2023.0,TRAIN_DEV,False,False,True
+D_f29a3024579d8c35,A,Melatonin Decreases Negative Effects of Combined Drought and High Temperature Stresses through Enhanced Antioxidant Defense System in Tomato Leaves,2023,2023.0,TRAIN_DEV,False,False,True
+D_eb5fd0bbbe9e672b,A,Exogenous Putrescine Increases Heat Tolerance in Tomato Seedlings by Regulating Chlorophyll Metabolism and Enhancing Antioxidant Defense Efficiency,2022,2022.0,TRAIN_DEV,False,False,True
+D_19acd8a2eb667eab,A,Proteomic Analysis Reveals the Positive Effect of Exogenous Spermidine in Tomato Seedlings’ Response to High-Temperature Stress,2017,2017.0,TRAIN_DEV,False,False,True
+D_420417e55e5fd878,A,Spermidine carbon dots enhance thermotolerance by modulating photosynthesis and cellular redox homeostasis in tomato,2023,2023.0,TRAIN_DEV,False,False,True
+D_a8f40ff0fde80373,A,Heat Stress and Spermidine: Effect on Chlorophyll Fluorescence in Tomato Plants,2001,2001.0,TRAIN_DEV,False,False,True
+D_290cc24e3ad5811b,A,Exogenous salicylic acid increases the heat tolerance in Tomato (Solanum lycopersicum L) by enhancing photosynthesis efficiency and improving antioxidant defense system through scavenging of reactive oxygen species,2019,2019.0,TRAIN_DEV,False,False,True
+D_abf6e25c7a34e151,A,Modulation of heat shock factors accompanies salicylic acid-mediated potentiation of Hsp70 in tomato seedlings,2008,2008.0,TRAIN_DEV,False,False,True
+D_96783198d1ea07c8,A,"Treatment with 24-epibrassinolide, a brassinosteroid, increases the basic thermotolerance of Brassica napus and tomato seedlings",1999,1999.0,TRAIN_DEV,False,False,True
+D_9ed0583014ff00a9,A,"Physiological and molecular effects of 24-epibrassinolide, a brassinosteroid on thermotolerance of tomato",2005,2005.0,TRAIN_DEV,False,False,True
+D_eaffd20bc001c512,A,Efficacy of Chitosan on Performance of Tomato (Lycopersicon esculentum L.) Plant under Water Stress Condition,2020,2020.0,TRAIN_DEV,False,False,True
+D_6be67cfb4a939905,A,Mitigation the adverse effect of salinity stress on the performance of the tomato crop by exogenous application of chitosan,2020,2020.0,TRAIN_DEV,False,False,True
+D_377a9c92386dec62,A,Silicon restrains drought-induced ROS accumulation by promoting energy dissipation in leaves of tomato,2020,2020.0,TRAIN_DEV,False,False,True
+D_c22d7f2482a35365,A,Combined Effects of Induced Water Deficit and Foliar Application of Silicon on the Gas Exchange of Tomatoes for Processing,2020,2020.0,TRAIN_DEV,False,False,True
+D_8242f051a4fe7977,A,"Melatonin in Micro-Tom Tomato: Improved Drought Tolerance via the Regulation of the Photosynthetic Apparatus, Membrane Stability, Osmoprotectants, and Root System",2022,2022.0,TRAIN_DEV,False,False,True
+D_3d26d4919cba6258,A,Transcriptome and physiological analysis of increase in drought stress tolerance by melatonin in tomato,2022,2022.0,TRAIN_DEV,False,False,True
+D_3604e559113c3e0c,A,"Melatonin Improves Drought Stress Tolerance of Tomato by Modulating Plant Growth, Root Architecture, Photosynthesis, and Antioxidant Defense System",2022,2022.0,TRAIN_DEV,False,False,True
+D_67175170b0043ca2,A,"Melatonin-mediated endogenous nitric oxide coordinately boosts stability through proline and nitrogen metabolism, antioxidant capacity, and Na+/K+ transporters in tomato under NaCl stress",2023,2023.0,TRAIN_DEV,False,False,True
+D_9967e19420eea449,A,"Effect of Biochar Application on Morpho-Physiological Traits, Yield, and Water Use Efficiency of Tomato Crop under Water Quality and Drought Stress",2023,2023.0,TRAIN_DEV,False,False,True
+D_e4b71af422848be3,A,Photosynthetic response of drought- and salt-stressed tomato and turnip rape plants to foliar-applied glycinebetaine,1999,1999.0,TRAIN_DEV,False,False,True
+D_8d9a93d3887cba24,A,Proteomic analysis of salt-stressed tomato (Solanum lycopersicum) seedlings: effect of genotype and exogenous application of glycinebetaine,2009,2009.0,TRAIN_DEV,False,False,True
+D_3086dff1f0079347,A,Can Biostimulants Increase Resilience of Hydroponically-Grown Tomato to Combined Water and Nutrient Stress?,2021,2021.0,TRAIN_DEV,False,False,True
+D_ace2a6928dbadb08,C,"Physiological, Ecological, and Biochemical Implications in Tomato Plants of Two Plant Biostimulants: Arbuscular Mycorrhizal Fungi and Seaweed Extract",2020,2020.0,TRAIN_DEV,False,False,True
+D_81615f2c73e69f10,C,"Humic acid enhances the growth of tomato promoted by endophytic bacterial strains through the activation of hormone-, growth- and transcription-related processes",2020,2020.0,TRAIN_DEV,False,False,True
+D_a73d52641a9ca5b5,A,Salicylic acid regulates two photosystem II protection pathways in tomato under chilling stress mediated by ETHYLENE INSENSITIVE 3-like proteins,2023,2023.0,TRAIN_DEV,False,False,True
+D_f552b684c904a03d,A,Brassinosteroid signaling positively regulates abscisic acid biosynthesis in response to chilling stress in tomato,2023,2023.0,TRAIN_DEV,False,False,True
+D_5cd248bbaa94d91e,A,Exogenous DA-6 Improves the Low Night Temperature Tolerance of Tomato Through Regulating Cytokinin,2021,2021.0,TRAIN_DEV,False,False,True
+D_5b73f610a0b0297e,A,Bacillus methylotrophicus Could Improve the Tolerance and Recovery Ability of the Tomato to Low-Temperature Stress and Improve Fruit Quality,2023,2023.0,TRAIN_DEV,False,False,True
+D_8c8e09f7233bba1a,A,24-epibrassinolide improved chilled tomato photosynthetic performance by stabilizing electron transport chain and function of photosystem II,2022,2022.0,TRAIN_DEV,False,False,True
+D_28dcbcead19112fc,A,24-Epibrassinoslide enhances plant tolerance to stress from low temperatures and poor light intensities in tomato (Lycopersicon esculentum Mill.),2016,2016.0,TRAIN_DEV,False,False,True
+D_acb6fa46f90f95cf,A,Alleviating effects of exogenous Gamma-aminobutiric acid on tomato seedling under chilling stress,2014,2014.0,TRAIN_DEV,False,False,True
+D_d38fd77d2f6b9f61,A,Evaluation potential of PGPR to protect tomato against Fusarium wilt and promote plant growth,2021,2021.0,TRAIN_DEV,False,False,True
+D_2839c8267b75ab63,A,Effective Applications of Trichoderma spp. as Biofertilizers and Biocontrol Agents Mitigate Tomato Fusarium Wilt Disease,2022,2022.0,TRAIN_DEV,False,False,True
+D_ffa96488f154e03a,A,Efficacy of Seed-Biopriming with Trichoderma spp. and Foliar Spraying of ZnO-Nanoparticles Induce Cherry Tomato Growth and Resistance to Fusarium Wilt Disease,2023,2023.0,TRAIN_DEV,False,False,True
+D_e5a32e2b8a006148,A,Trichoderma asperellum empowers tomato plants and suppresses Fusarium oxysporum through priming responses,2023,2023.0,TRAIN_DEV,False,False,True
+D_1d112c983f4db29f,A,Evaluation and Genome Mining of Bacillus stercoris Isolate B.PNR1 as Potential Agent for Fusarium Wilt Control and Growth Promotion of Tomato,2023,2023.0,TRAIN_DEV,False,False,True
+D_bb4e439df2bd13d3,A,"Plant Growth Promotion of Trichoderma virens, Tv911 on Some Vegetables and Its Antagonistic Effect on Fusarium Wilt of Tomato",2020,2020.0,TRAIN_DEV,False,False,True
+D_5cca76407a6180d4,A,Treatment with chitosan enhances resistance of tomato plants to the crown and root rot pathogen Fusarium oxysporum f. sp. radicis-lycopersici,1992,1992.0,TRAIN_DEV,False,False,True
+D_c8ec8269b09b613c,A,Plant Growth Promoting Rhizobacteria for Biocontrol of Tomato Bacterial Wilt Caused by Ralstonia solanacearum,2022,2022.0,TRAIN_DEV,False,False,True
+D_1c70767428261b78,A,Biocontrol of tomato wilt by plant growth-promoting rhizobacteria,2004,2004.0,TRAIN_DEV,False,False,True
+D_0149099c58523e03,A,Biocontrol of Late Blight and Plant Growth Promotion in Tomato Using Rhizobacterial Isolates,2013,2013.0,TRAIN_DEV,False,False,True
+D_6c46424adc383efb,A,Growth stimulation and induction of systemic resistance in tomato against early and late blight by Bacillus subtilis OTPB1 or Trichoderma harzianum OTPB3,2013,2013.0,TRAIN_DEV,False,False,True
+D_9f55f313bda6b2a2,A,Use of Trichoderma culture filtrates as a sustainable approach to mitigate early blight disease of tomato and their influence on plant biomarkers and antioxidants production,2023,2023.0,TRAIN_DEV,False,False,True
+D_d67eeac708b1827d,A,Growth promotion and induction of resistance in tomato plant against Xanthomonas euvesicatoria and Alternaria solani by Trichoderma spp.,2011,2011.0,TRAIN_DEV,False,False,True
+D_bd5532141c055c81,A,"Bacillus subtilis SL18r Induces Tomato Resistance Against Botrytis cinerea, Involving Activation of Long Non-coding RNA, MSTRG18363, to Decoy miR1918",2021,2021.0,TRAIN_DEV,False,False,True
+D_f5d864328f5063bb,A,Integrated biological control of bacterial speck and spot of tomato under field conditions using foliar biological control agents and plant growth-promoting rhizobacteria,2006,2006.0,TRAIN_DEV,False,False,True
+D_1955eb8ae71bee69,A,Growth promotion of tomato plants by rhizobacteria and imposition of energy stress on Rhizoctonia solani,1995,1995.0,TRAIN_DEV,False,False,True
+D_ac0f91860f5d68f4,A,"Evaluation of Trichoderma harzianum and Serratia proteamaculans effect on disease suppression, stimulation of ROS-scavenging enzymes and improving tomato growth infected by Rhizoctonia solani",2016,2016.0,TRAIN_DEV,False,False,True
+D_a64e8c05649ff1ea,A,Modulation of Tomato Response to Rhizoctonia solani by Trichoderma harzianum and Its Secondary Metabolite Harzianic Acid,2018,2018.0,TRAIN_DEV,False,False,True
+D_78e9f6919306e144,A,Protective and Curative Effects of Trichoderma asperelloides Ta41 on Tomato Root Rot Caused by Rhizoctonia solani Rs33,2021,2021.0,TRAIN_DEV,False,False,True
+D_4f6ea943eba528ea,A,Trichoderma pubescens Elicit Induced Systemic Resistance in Tomato Challenged by Rhizoctonia solani,2023,2023.0,TRAIN_DEV,False,False,True
+D_559f1305a28066e2,A,The effect of salt-tolerant antagonistic bacteria from tomato rhizosphere on plant growth promotion and damping-off disease suppression under salt-stress conditions,2020,2020.0,TRAIN_DEV,False,False,True
+D_a4c2f7c987f40633,A,Bacillus subtilis MBI600 Promotes Growth of Tomato Plants and Induces Systemic Resistance Contributing to the Control of Soilborne Pathogens,2021,2021.0,TRAIN_DEV,False,False,True
+D_8321f33fd5a117d5,A,Development of new formulations of Bacillus subtilis for management of tomato damping-off caused by Pythium aphanidermatum,2005,2005.0,TRAIN_DEV,False,False,True
+D_f11edfbcd5c9c141,A,Plant resistance to tomato yellow leaf curl virus is enhanced by Bacillus amyloliquefaciens Ba13 through modulation of RNA interference,2023,2023.0,TRAIN_DEV,False,False,True
+D_0fe67329eccb1bd9,A,Bacillus amyloliquefaciens Ba13 induces plant systemic resistance and improves rhizosphere microecology against tomato yellow leaf curl virus disease,2019,2019.0,TRAIN_DEV,False,False,True
+D_c727d442a28f6420,A,Suppressive Effect of Bioactive Extracts of Bacillus sp. H8-1 and Bacillus sp. K203 on Tomato Wilt Caused by Clavibacter michiganensis subsp. michiganensis,2022,2022.0,TRAIN_DEV,False,False,True

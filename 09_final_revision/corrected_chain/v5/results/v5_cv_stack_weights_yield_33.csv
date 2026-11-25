@@ -1,0 +1,11 @@
+context,stack,MR0,RIDGE_REF,RIDGE_V3TE,RF_V3TETF,MR2mt
+yield|seed33|fold0,LSTACK_A,0.0,0.8228,0.1772,0.0,
+yield|seed33|fold0,LSTACK_B,0.0,0.7163,0.0,0.0,0.2837
+yield|seed33|fold1,LSTACK_A,0.0,0.102,0.057,0.841,
+yield|seed33|fold1,LSTACK_B,0.0,0.0857,0.0498,0.4113,0.4531
+yield|seed33|fold2,LSTACK_A,0.4544,0.5456,0.0,0.0,
+yield|seed33|fold2,LSTACK_B,0.0103,0.4695,0.0,0.0,0.5201
+yield|seed33|fold3,LSTACK_A,0.4403,0.5597,0.0,0.0,
+yield|seed33|fold3,LSTACK_B,0.1925,0.4744,0.0,0.0,0.3331
+yield|seed33|fold4,LSTACK_A,0.0328,0.8748,0.0,0.0924,
+yield|seed33|fold4,LSTACK_B,0.0,0.6134,0.0,0.0,0.3866

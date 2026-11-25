@@ -1,0 +1,281 @@
+{
+ "first_pass": {
+  "crossref": 9000,
+  "europe_pmc": 9000,
+  "openalex": 1910
+ },
+ "precision": {
+  "europe_pmc_precision": 17539,
+  "openalex_precision": 2178
+ },
+ "cap_hits_first_pass": {
+  "crossref": 30,
+  "europe_pmc": 30,
+  "openalex": 1
+ },
+ "citation": {
+  "seeds": 24,
+  "relations": 4029,
+  "unique": 3350
+ },
+ "partition": {
+  "development": 7331,
+  "temporal": 4801,
+  "unresolved_year": 9
+ },
+ "identified_by": {
+  "found_systematic_search": 5474,
+  "found_citation_chaining": 3350,
+  "found_precision_search": 5497
+ },
+ "first_screening": {
+  "ADVANCE_FULLTEXT: ABSTRACT_UNAVAILABLE_CONSERVATIVE_ADVANCE": 1258,
+  "ADVANCE_FULLTEXT: CROP_STRESS_TREATMENT_PRESENT": 471,
+  "ADVANCE_FULLTEXT: TITLE_ELIGIBLE_ABSTRACT_UNAVAILABLE": 3,
+  "EXCLUDE: NOT_PRIMARY_EXPERIMENT": 837,
+  "EXCLUDE: WRONG_CROP": 1762,
+  "EXCLUDE: WRONG_OR_NO_BIOSTIMULANT": 635,
+  "EXCLUDE: WRONG_STRESS": 2365
+ },
+ "abstract_available": 5822,
+ "second_step": {
+  "RETAINED": 1192,
+  "EXCLUDED_WRONG_CROP": 301,
+  "EXCLUDED_WRONG_STRESS": 122,
+  "EXCLUDED_WRONG_OR_NO_BIOSTIMULANT": 85,
+  "DUPLICATE_OF_RETAINED_PUBLICATION": 18,
+  "FIRST_PUBLISHED_2024_OR_LATER": 6,
+  "DUPLICATE_OF_EXCLUDED_PUBLICATION": 4,
+  "EXCLUDED_NOT_PRIMARY_EXPERIMENT": 4
+ },
+ "class_change": {
+  "A -> B": 1,
+  "A -> C": 2,
+  "A -> D": 1,
+  "A -> REMOVED_DUPLICATE": 2,
+  "A -> X": 3,
+  "B -> A": 9,
+  "B -> C": 1,
+  "B -> E": 2,
+  "B -> REMOVED_DUPLICATE": 1,
+  "B -> X": 4
+ },
+ "class_final": {
+  "A": 399,
+  "B": 142,
+  "X": 92,
+  "D": 54,
+  "E": 44,
+  "C": 32,
+  "REMOVED_DUPLICATE": 3
+ },
+ "route_by_class": {
+  "A": {
+   "CANDIDATE_LIST": 298,
+   "COVERAGE_SEARCH": 2,
+   "EXPANSION_LEDGER": 18,
+   "NOT_IN_ANY_STORED_LEDGER": 53,
+   "SCREENED_BUT_EXCLUDED_BY_RULE": 28
+  },
+  "B": {
+   "CANDIDATE_LIST": 134,
+   "COVERAGE_SEARCH": 0,
+   "EXPANSION_LEDGER": 1,
+   "NOT_IN_ANY_STORED_LEDGER": 2,
+   "SCREENED_BUT_EXCLUDED_BY_RULE": 5
+  },
+  "C": {
+   "CANDIDATE_LIST": 28,
+   "COVERAGE_SEARCH": 0,
+   "EXPANSION_LEDGER": 0,
+   "NOT_IN_ANY_STORED_LEDGER": 2,
+   "SCREENED_BUT_EXCLUDED_BY_RULE": 2
+  },
+  "D": {
+   "CANDIDATE_LIST": 48,
+   "COVERAGE_SEARCH": 0,
+   "EXPANSION_LEDGER": 0,
+   "NOT_IN_ANY_STORED_LEDGER": 5,
+   "SCREENED_BUT_EXCLUDED_BY_RULE": 1
+  },
+  "E": {
+   "CANDIDATE_LIST": 42,
+   "COVERAGE_SEARCH": 0,
+   "EXPANSION_LEDGER": 0,
+   "NOT_IN_ANY_STORED_LEDGER": 2,
+   "SCREENED_BUT_EXCLUDED_BY_RULE": 0
+  },
+  "REMOVED_DUPLICATE": {
+   "CANDIDATE_LIST": 2,
+   "COVERAGE_SEARCH": 0,
+   "EXPANSION_LEDGER": 1,
+   "NOT_IN_ANY_STORED_LEDGER": 0,
+   "SCREENED_BUT_EXCLUDED_BY_RULE": 0
+  },
+  "X": {
+   "CANDIDATE_LIST": 84,
+   "COVERAGE_SEARCH": 1,
+   "EXPANSION_LEDGER": 2,
+   "NOT_IN_ANY_STORED_LEDGER": 5,
+   "SCREENED_BUT_EXCLUDED_BY_RULE": 0
+  }
+ },
+ "route": {
+  "CANDIDATE_LIST": 636,
+  "NOT_IN_ANY_STORED_LEDGER": 69,
+  "SCREENED_BUT_EXCLUDED_BY_RULE": 36,
+  "EXPANSION_LEDGER": 22,
+  "COVERAGE_SEARCH": 3
+ },
+ "candidates": {
+  "DOI only, no open route listed": {
+   "False": 368,
+   "True": 161
+  },
+  "PMC open access": {
+   "False": 0,
+   "True": 13
+  },
+  "no DOI and no open route": {
+   "False": 34,
+   "True": 4
+  },
+  "open route listed": {
+   "False": 152,
+   "True": 460
+  }
+ },
+ "candidates_obtained": 638,
+ "candidates_by_abstract": {
+  "ABSTRACT_UNAVAILABLE_CONSERVATIVE_ADVANCE": {
+   "False": 372,
+   "True": 260
+  },
+  "CROP_STRESS_TREATMENT_PRESENT": {
+   "False": 182,
+   "True": 377
+  },
+  "TITLE_ELIGIBLE_ABSTRACT_UNAVAILABLE": {
+   "False": 0,
+   "True": 1
+  }
+ },
+ "classA_state": {
+  "CLOSED": 278,
+  "NO_TARGET_CONFIRMED": 104,
+  "EXCLUDED_SCOPE": 17
+ },
+ "scope_flags": {
+  "NO_BIOSTIMULANT": 5,
+  "NO_IMPOSED_STRESS": 4,
+  "REVIEW_ARTICLE": 2,
+  "OTHER": 2,
+  "POSTHARVEST_ONLY": 1,
+  "NOT_TOMATO": 1,
+  "GENOMICS_OR_INVITRO_ONLY": 1,
+  "MICROBIOME_ONLY": 1
+ },
+ "state_x_analysis": {
+  "CLOSED": {
+   "False": 51,
+   "True": 227
+  },
+  "EXCLUDED_SCOPE": {
+   "False": 17,
+   "True": 0
+  },
+  "NO_TARGET_CONFIRMED": {
+   "False": 80,
+   "True": 24
+  }
+ },
+ "analysis_routes": {
+  "yield": {
+   "CANDIDATE_LIST": 54,
+   "NOT_IN_ANY_STORED_LEDGER": 12,
+   "SCREENED_BUT_EXCLUDED_BY_RULE": 5,
+   "EXPANSION_LEDGER": 4,
+   "COVERAGE_SEARCH": 1
+  },
+  "biomass": {
+   "CANDIDATE_LIST": 126,
+   "NOT_IN_ANY_STORED_LEDGER": 25,
+   "SCREENED_BUT_EXCLUDED_BY_RULE": 12,
+   "EXPANSION_LEDGER": 8,
+   "COVERAGE_SEARCH": 1
+  },
+  "chlorophyll": {
+   "CANDIDATE_LIST": 78,
+   "NOT_IN_ANY_STORED_LEDGER": 9,
+   "SCREENED_BUT_EXCLUDED_BY_RULE": 4,
+   "EXPANSION_LEDGER": 3
+  },
+  "all": {
+   "CANDIDATE_LIST": 188,
+   "NOT_IN_ANY_STORED_LEDGER": 36,
+   "SCREENED_BUT_EXCLUDED_BY_RULE": 15,
+   "EXPANSION_LEDGER": 10,
+   "COVERAGE_SEARCH": 2
+  }
+ },
+ "stress_routes": {
+  "BIOTIC": {
+   "False": 12,
+   "True": 6
+  },
+  "CHEMICAL_TOXICITY": {
+   "False": 0,
+   "True": 2
+  },
+  "COLD": {
+   "False": 10,
+   "True": 2
+  },
+  "COMBINED": {
+   "False": 2,
+   "True": 6
+  },
+  "DROUGHT": {
+   "False": 12,
+   "True": 55
+  },
+  "FLOOD_HYPOXIA": {
+   "False": 1,
+   "True": 0
+  },
+  "HEAT": {
+   "False": 10,
+   "True": 8
+  },
+  "HEAVY_METAL": {
+   "False": 0,
+   "True": 6
+  },
+  "NONE": {
+   "False": 49,
+   "True": 151
+  },
+  "NUTRIENT": {
+   "False": 0,
+   "True": 3
+  },
+  "OTHER": {
+   "False": 2,
+   "True": 0
+  },
+  "OTHER_MANAGEMENT": {
+   "False": 0,
+   "True": 1
+  },
+  "SALINITY": {
+   "False": 14,
+   "True": 92
+  }
+ },
+ "class_evidence_level": {
+  "title and abstract": 448,
+  "full text or methods": 149,
+  "manual semantic review": 141,
+  "other note": 23
+ }
+}

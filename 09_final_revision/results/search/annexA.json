@@ -1,0 +1,308 @@
+{
+ "coverage": {
+  "runs": 15,
+  "records": 4819
+ },
+ "expansion_queries": 52,
+ "pooled": [
+  {
+   "endpoint": "yield",
+   "set": "TRAIN_primary",
+   "k": 831,
+   "studies": 76,
+   "mu": 45.3,
+   "lo": 33.2,
+   "hi": 58.6
+  },
+  {
+   "endpoint": "biomass",
+   "set": "TRAIN_primary",
+   "k": 1452,
+   "studies": 172,
+   "mu": 34.7,
+   "lo": 29.8,
+   "hi": 39.7
+  },
+  {
+   "endpoint": "chlorophyll",
+   "set": "TRAIN_primary",
+   "k": 607,
+   "studies": 94,
+   "mu": 25.3,
+   "lo": 19.4,
+   "hi": 31.6
+  },
+  {
+   "endpoint": "yield",
+   "set": "candidate list",
+   "k": 599,
+   "studies": 54,
+   "mu": 48.5,
+   "lo": 32.3,
+   "hi": 66.7
+  },
+  {
+   "endpoint": "biomass",
+   "set": "candidate list",
+   "k": 1122,
+   "studies": 126,
+   "mu": 32.2,
+   "lo": 26.6,
+   "hi": 38.2
+  },
+  {
+   "endpoint": "chlorophyll",
+   "set": "candidate list",
+   "k": 555,
+   "studies": 78,
+   "mu": 22.8,
+   "lo": 17.3,
+   "hi": 28.6
+  },
+  {
+   "endpoint": "yield",
+   "set": "other routes",
+   "k": 232,
+   "studies": 22,
+   "mu": 37.1,
+   "lo": 23.2,
+   "hi": 52.6
+  },
+  {
+   "endpoint": "biomass",
+   "set": "other routes",
+   "k": 330,
+   "studies": 46,
+   "mu": 43.4,
+   "lo": 34.1,
+   "hi": 53.3
+  },
+  {
+   "endpoint": "chlorophyll",
+   "set": "other routes",
+   "k": 52,
+   "studies": 16,
+   "mu": 39.3,
+   "lo": 14.9,
+   "hi": 68.9
+  }
+ ],
+ "rule_upper_bound": {
+  "any_mention": 943,
+  "tomato_in_title": 589
+ },
+ "A1": [
+  [
+   "Query",
+   "Boolean string (Europe PMC)",
+   "First pass CR / EP / OA",
+   "Expansion EP / OA"
+  ],
+  [
+   "drought generic",
+   "(tomato OR \"Solanum lycopersicum\") AND (drought OR \"water deficit\" OR \"water stress\") AND (biostimulant* OR bioeffector*)",
+   "300 / 300 / 101",
+   "245 / 101"
+  ],
+  [
+   "drought microbial",
+   "(tomato OR \"Solanum lycopersicum\") AND (drought OR \"water deficit\" OR \"water stress\") AND (PGPR OR PGPB OR \"plant growth promoting bacteria\" OR mycorrhiza* OR Trichoderma)",
+   "300 / 300 / 90",
+   "563 / 90"
+  ],
+  [
+   "drought nonmicrobial",
+   "(tomato OR \"Solanum lycopersicum\") AND (drought OR \"water deficit\" OR \"water stress\") AND (\"seaweed extract\" OR \"algal extract\" OR \"protein hydrolysate\" OR \"humic acid\" OR chitosan OR \"plant extract\")",
+   "300 / 300 / 46",
+   "206 / 46"
+  ],
+  [
+   "drought bacterial synonyms",
+   "(tomato OR \"Solanum lycopersicum\") AND (drought OR \"water deficit\" OR \"water stress\") AND (Bacillus OR Pseudomonas OR Azospirillum OR rhizobacter*) AND (inocul* OR biofertil*)",
+   "300 / 300 / 280",
+   "556 / 280"
+  ],
+  [
+   "drought fungal synonyms",
+   "(tomato OR \"Solanum lycopersicum\") AND (drought OR \"water deficit\" OR \"water stress\") AND (\"arbuscular mycorrhizal\" OR AMF OR Funneliformis OR Rhizophagus OR Glomus OR Trichoderma)",
+   "300 / 300 / 73",
+   "416 / 73"
+  ],
+  [
+   "drought organic synonyms",
+   "(tomato OR \"Solanum lycopersicum\") AND (drought OR \"water deficit\" OR \"water stress\") AND (\"amino acid\" OR fulvic OR humate OR \"botanical extract\" OR moringa OR microalgae OR alginate)",
+   "300 / 300 / 2",
+   "1,688 / 2"
+  ],
+  [
+   "drought mineral polymer",
+   "(tomato OR \"Solanum lycopersicum\") AND (drought OR \"water deficit\" OR \"water stress\") AND (silicon OR selenium OR chitosan OR oligosaccharide) AND (biostimul* OR tolerance OR mitigat*)",
+   "300 / 300 / 21",
+   "329 / 21"
+  ],
+  [
+   "salinity generic",
+   "(tomato OR \"Solanum lycopersicum\") AND (salinity OR \"salt stress\" OR saline) AND (biostimulant* OR bioeffector*)",
+   "300 / 300 / 172",
+   "254 / 172"
+  ],
+  [
+   "salinity microbial",
+   "(tomato OR \"Solanum lycopersicum\") AND (salinity OR \"salt stress\" OR saline) AND (PGPR OR PGPB OR \"plant growth promoting bacteria\" OR mycorrhiza* OR Trichoderma)",
+   "300 / 300 / 153",
+   "707 / 153"
+  ],
+  [
+   "salinity nonmicrobial",
+   "(tomato OR \"Solanum lycopersicum\") AND (salinity OR \"salt stress\" OR saline) AND (\"seaweed extract\" OR \"algal extract\" OR \"protein hydrolysate\" OR \"humic acid\" OR chitosan OR \"plant extract\")",
+   "300 / 300 / 81",
+   "268 / 81"
+  ],
+  [
+   "salinity bacterial synonyms",
+   "(tomato OR \"Solanum lycopersicum\") AND (salinity OR \"salt stress\" OR saline) AND (Bacillus OR Pseudomonas OR Azospirillum OR rhizobacter*) AND (inocul* OR biofertil*)",
+   "300 / 300 / 300",
+   "847 / 568"
+  ],
+  [
+   "salinity fungal synonyms",
+   "(tomato OR \"Solanum lycopersicum\") AND (salinity OR \"salt stress\" OR saline) AND (\"arbuscular mycorrhizal\" OR AMF OR Funneliformis OR Rhizophagus OR Glomus OR Trichoderma)",
+   "300 / 300 / 112",
+   "469 / 112"
+  ],
+  [
+   "salinity organic synonyms",
+   "(tomato OR \"Solanum lycopersicum\") AND (salinity OR \"salt stress\" OR saline) AND (\"amino acid\" OR fulvic OR humate OR \"botanical extract\" OR moringa OR microalgae OR alginate)",
+   "300 / 300 / 2",
+   "1,885 / 2"
+  ],
+  [
+   "salinity mineral polymer",
+   "(tomato OR \"Solanum lycopersicum\") AND (salinity OR \"salt stress\" OR saline) AND (silicon OR selenium OR chitosan OR oligosaccharide) AND (biostimul* OR tolerance OR mitigat*)",
+   "300 / 300 / 28",
+   "366 / 28"
+  ],
+  [
+   "heat generic",
+   "(tomato OR \"Solanum lycopersicum\") AND (\"heat stress\" OR \"high temperature\" OR \"thermal stress\") AND (biostimulant* OR bioeffector*)",
+   "300 / 300 / 55",
+   "68 / 55"
+  ],
+  [
+   "heat microbial",
+   "(tomato OR \"Solanum lycopersicum\") AND (\"heat stress\" OR \"high temperature\" OR \"thermal stress\") AND (PGPR OR PGPB OR \"plant growth promoting bacteria\" OR mycorrhiza* OR Trichoderma)",
+   "300 / 300 / 34",
+   "189 / 34"
+  ],
+  [
+   "heat nonmicrobial",
+   "(tomato OR \"Solanum lycopersicum\") AND (\"heat stress\" OR \"high temperature\" OR \"thermal stress\") AND (\"seaweed extract\" OR \"algal extract\" OR \"protein hydrolysate\" OR \"humic acid\" OR chitosan OR \"plant extract\")",
+   "300 / 300 / 28",
+   "87 / 28"
+  ],
+  [
+   "heat bacterial synonyms",
+   "(tomato OR \"Solanum lycopersicum\") AND (\"heat stress\" OR \"high temperature\" OR \"thermal stress\") AND (Bacillus OR Pseudomonas OR Azospirillum OR rhizobacter*) AND (inocul* OR biofertil*)",
+   "300 / 300 / 97",
+   "224 / 97"
+  ],
+  [
+   "heat fungal synonyms",
+   "(tomato OR \"Solanum lycopersicum\") AND (\"heat stress\" OR \"high temperature\" OR \"thermal stress\") AND (\"arbuscular mycorrhizal\" OR AMF OR Funneliformis OR Rhizophagus OR Glomus OR Trichoderma)",
+   "300 / 300 / 31",
+   "139 / 31"
+  ],
+  [
+   "heat organic synonyms",
+   "(tomato OR \"Solanum lycopersicum\") AND (\"heat stress\" OR \"high temperature\" OR \"thermal stress\") AND (\"amino acid\" OR fulvic OR humate OR \"botanical extract\" OR moringa OR microalgae OR alginate)",
+   "300 / 300 / 0",
+   "811 / 0"
+  ],
+  [
+   "heat mineral polymer",
+   "(tomato OR \"Solanum lycopersicum\") AND (\"heat stress\" OR \"high temperature\" OR \"thermal stress\") AND (silicon OR selenium OR chitosan OR oligosaccharide) AND (biostimul* OR tolerance OR mitigat*)",
+   "300 / 300 / 14",
+   "150 / 14"
+  ],
+  [
+   "drought extended",
+   "(tomato OR \"Solanum lycopersicum\") AND (\"deficit irrigation\" OR \"water withholding\" OR \"water limitation\" OR \"water scarcity\") AND (biostimul* OR PGPR OR PGPB OR mycorrhiza* OR Trichoderma OR seaweed OR hydrolysate OR humic OR chitosan)",
+   "300 / 300 / 0",
+   "96 / 0"
+  ],
+  [
+   "salinity extended",
+   "(tomato OR \"Solanum lycopersicum\") AND (NaCl OR \"saline irrigation\" OR salinization OR \"osmotic stress\") AND (biostimul* OR PGPR OR PGPB OR mycorrhiza* OR Trichoderma OR seaweed OR hydrolysate OR humic OR chitosan)",
+   "300 / 300 / 6",
+   "875 / 6"
+  ],
+  [
+   "heat extended",
+   "(tomato OR \"Solanum lycopersicum\") AND (heatwave OR \"elevated temperature\" OR thermotolerance OR warming) AND (biostimul* OR PGPR OR PGPB OR mycorrhiza* OR Trichoderma OR seaweed OR hydrolysate OR humic OR chitosan)",
+   "300 / 300 / 1",
+   "117 / 1"
+  ],
+  [
+   "drought bacterial residual",
+   "(tomato OR \"Solanum lycopersicum\") AND (drought OR \"water deficit\" OR \"water stress\") AND (bioinoculant* OR \"microbial inoculant\" OR endophyte* OR \"endophytic bacteria\" OR Azotobacter OR Enterobacter OR Serratia OR Burkholderia)",
+   "300 / 300 / 61",
+   "407 / 61"
+  ],
+  [
+   "drought natural product residual",
+   "(tomato OR \"Solanum lycopersicum\") AND (drought OR \"water deficit\" OR \"water stress\") AND (kelp OR macroalgae OR \"algal biomass\" OR \"plant-derived extract\" OR peptide* OR \"protein hydrolysate\" OR \"amino acid\" OR fulvate OR humate OR \"natural biostimulant\")",
+   "300 / 300 / 0",
+   "1,836 / 0"
+  ],
+  [
+   "salinity bacterial residual",
+   "(tomato OR \"Solanum lycopersicum\") AND (salinity OR \"salt stress\" OR saline) AND (bioinoculant* OR \"microbial inoculant\" OR endophyte* OR \"endophytic bacteria\" OR Azotobacter OR Enterobacter OR Serratia OR Burkholderia)",
+   "300 / 300 / 108",
+   "582 / 108"
+  ],
+  [
+   "salinity natural product residual",
+   "(tomato OR \"Solanum lycopersicum\") AND (salinity OR \"salt stress\" OR saline) AND (kelp OR macroalgae OR \"algal biomass\" OR \"plant-derived extract\" OR peptide* OR \"protein hydrolysate\" OR \"amino acid\" OR fulvate OR humate OR \"natural biostimulant\")",
+   "300 / 300 / 0",
+   "2,137 / 0"
+  ],
+  [
+   "heat bacterial residual",
+   "(tomato OR \"Solanum lycopersicum\") AND (\"heat stress\" OR \"high temperature\" OR \"thermal stress\") AND (bioinoculant* OR \"microbial inoculant\" OR endophyte* OR \"endophytic bacteria\" OR Azotobacter OR Enterobacter OR Serratia OR Burkholderia)",
+   "300 / 300 / 14",
+   "130 / 14"
+  ],
+  [
+   "heat natural product residual",
+   "(tomato OR \"Solanum lycopersicum\") AND (\"heat stress\" OR \"high temperature\" OR \"thermal stress\") AND (kelp OR macroalgae OR \"algal biomass\" OR \"plant-derived extract\" OR peptide* OR \"protein hydrolysate\" OR \"amino acid\" OR fulvate OR humate OR \"natural biostimulant\")",
+   "300 / 300 / 0",
+   "892 / 0"
+  ]
+ ],
+ "A2": [
+  [
+   "Endpoint",
+   "All TRAIN studies",
+   "Found through the candidate list",
+   "Found by other routes"
+  ],
+  [
+   "Fruit yield",
+   "+45 [33, 59] (831 / 76)",
+   "+49 [32, 67] (599 / 54)",
+   "+37 [23, 53] (232 / 22)"
+  ],
+  [
+   "Dry biomass",
+   "+35 [30, 40] (1,452 / 172)",
+   "+32 [27, 38] (1,122 / 126)",
+   "+43 [34, 53] (330 / 46)"
+  ],
+  [
+   "Leaf chlorophyll",
+   "+25 [19, 32] (607 / 94)",
+   "+23 [17, 29] (555 / 78)",
+   "+39 [15, 69] (52 / 16)"
+  ]
+ ]
+}

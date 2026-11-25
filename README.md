@@ -19,6 +19,7 @@ database (V6, 2026-11-22), an exploratory analysis of the prediction limits (V7)
 | `06_database_corrections_v6/` | V6 correction layer: errors found by re-checking the database against the full texts and systematic table-building errors; corrected analysis tables with a cell-level change log (`README_V6_RU.md`). The frozen V5 databases and tables are unchanged. |
 | `07_train_improvement_v7/` | Exploratory post-freeze analysis (TRAIN only): can database structure, filters or descriptor encoding improve prediction? Same CV engine, folds and evaluation rows (`README_V7_RU.md`; thesis Figure 27). |
 | `08_chlorophyll_target/` | V8: leaf chlorophyll content and chlorophyll index (SPAD) as a third target — extraction protocol and agent prompts (`docs/`), extraction / reconciliation / dataset scripts `c02`–`c08`, comparable CV of four targets (`c09`), stress × biostimulant meta-analysis (`c10`, `c13`), model freeze before the TEST extraction (`freeze/`, `c11`), one-time TEST evaluation (`c12`), extra analyses (`c15`, `c16`), thesis figures and tables (`figures_TFM_V8/`, `tables_TFM_V8/`, `c14`, `c17`) and the thesis-update scripts (`c18`, `c19`). See `README_V8_RU.md`. |
+| `09_final_revision/` | Final revision of the thesis: complete re-analysis of the corrected tables, nested selection, equal weight per study, risk-of-bias and variance sensitivity, all thesis figures, and the search and selection reconstructed record by record (`results/search`, S1–S6). See `README.md` in the folder. |
 
 ## Databases (release assets)
 
